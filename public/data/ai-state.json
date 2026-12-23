@@ -1,30 +1,431 @@
 {
-  "lastAnalyzedAt": "2026-12-23T13:34:50.657Z",
-  "analyzedFingerprints": [],
+  "lastAnalyzedAt": "2026-12-23T20:00:40.725Z",
+  "analyzedFingerprints": [
+    "6499bf0813cd4d9c",
+    "f2fe70186c262127",
+    "2f8ee9bbc062f391",
+    "97fec16a13b82f50",
+    "125cab30a6da3a45",
+    "962341e730269e9a",
+    "e482be06e7dafa10",
+    "1f151a3b600ee933",
+    "42f2569fc549dc3d",
+    "2008c0a1394f0f78",
+    "4544dabbb71aa6c1",
+    "787a48b553df8015",
+    "d55132827e11244e",
+    "934d1cba77fbd13c",
+    "b015ee8e8d457454",
+    "265afe149e9e26ad",
+    "48b730589f1bcca3",
+    "0e156068abb30f5e",
+    "272614e40ccc69df",
+    "2ba5d325970f99ec",
+    "4ec5051ad818a9ca",
+    "aa5621ed84be1e75",
+    "39da5352c1530b6f",
+    "1c10c6140697b3f4",
+    "94615f112648a273",
+    "4f2d3d0821d97932",
+    "fb41b3ebb9b7aff2",
+    "c198c4cc594e0aa3",
+    "47b53e7b69b14697",
+    "9934e6ddead414ef",
+    "f6969f9a3268cce4",
+    "953e8bf0aaceb430",
+    "1437c468a9cf5587",
+    "7d9315baff71d52b",
+    "a61cf49f9d1607f2",
+    "d48e11839c11c0ab",
+    "a933a3b8af96fd36",
+    "543448e10797cd76",
+    "9e16f9635855b195",
+    "2d4cf9db7864743d",
+    "0cae054e16ec2373",
+    "f18d68b14be2440f",
+    "19dc87877ab69feb",
+    "20cc8eec4ab58ca4",
+    "0c531454dbf9fe35",
+    "ddc04592fb2bf22c",
+    "d71d5d291a0621bb",
+    "fab92f7e07d2c6bb",
+    "c3b5fddc0223063c",
+    "f2f065115cbc0555",
+    "d7f2458c4684e1d0",
+    "a1f6988d1683ca7b",
+    "6aa28d4abda92079",
+    "aad2163d018ea2e6",
+    "b98e3e191faba539",
+    "7b3e35ff3bff7f30",
+    "7ae5f0fccf43d0a7",
+    "07a46dfe09ec55c4",
+    "1fd59ceaf0892094",
+    "91a017ef238e4c9b",
+    "00339c0b94e877dc",
+    "7b08b00d04cc8648",
+    "eb6f298510a6ffb5",
+    "93959c4aa99841dc",
+    "a1d57666e926ec86",
+    "c3d9960f7900ccf8",
+    "9b1d0efa09a5c1d9",
+    "c17b44ded9bc6b8c",
+    "fc00ce37c9962320",
+    "1c862200561f8731",
+    "6c2cf0328e9e787c",
+    "57eff1dcc46cd0ae",
+    "4258cbb4642533c0",
+    "4b2d3a4dd777e0af",
+    "1651ef962ceda65b",
+    "4fd92b01bac37d04",
+    "8d4dc681b168aab0",
+    "0f789b7038088960",
+    "284df26c24a36fa6",
+    "b61b3a50fe3eb322",
+    "2bd7c033e7c5fc74",
+    "59c2e55843276352",
+    "00dc4755dd46989a",
+    "9a6c29eb67ebae76",
+    "89712a4c2fcaa3cb",
+    "bdb2ee45ee41edbe",
+    "1e6059df3428fa04",
+    "dc77aea1bd8043dd",
+    "9f66d01cd8296944",
+    "056721f96728a79f",
+    "f5d799f1917247f8",
+    "b441bf443c36bb39",
+    "f89992f2ad6bed46",
+    "6f213dee0bbed81d",
+    "dbb076081d05d151",
+    "ab03afb533ebf2c9",
+    "0222028336da9c51",
+    "3070151a5231a77a",
+    "5996a19c7d7f3c56",
+    "e63c4d8707dbf950",
+    "e75fd0adc9972d25",
+    "94e8e99043ea64b6",
+    "72d5705e3bd6e5ec",
+    "c2ab6f4a1090e95b",
+    "807a7b4887f5d9e7",
+    "e50e5a0988b59627",
+    "ed35edfff972233b",
+    "4e32bed839331d7c",
+    "4ac3f98098c5d3b6",
+    "c63a71dc809b8fc2",
+    "45a38b92f6963490",
+    "7e89c97fa09cbb86",
+    "83581484ae04cdbb",
+    "4c191f26fccb19b2",
+    "0099b6b5943f90ae",
+    "8f7d960dd258055b",
+    "abb9ecba2d51d35d",
+    "25c8248a914ec006",
+    "6649aed0c86a8627",
+    "df15c607db308396",
+    "29519d3c1cd4141f",
+    "880c6ad2ad4b2b54",
+    "95333863be200449",
+    "8cec1ab246cc7dc2",
+    "5e0b6a8008307804",
+    "93bd746f41f9dc5c",
+    "015ea112dcd9a83c",
+    "d8327e0324d0ec35",
+    "d50cdd4e4246a189",
+    "46f25cfad8856645",
+    "d2bc9ff0f088425e",
+    "11146ed8b57a1f29",
+    "a92a08ccce5fc6a2",
+    "36f7f006bc494650",
+    "4630e690f673dcc2",
+    "2b5150d99593d934",
+    "6c2eae369a5fb94a",
+    "c1340b6e06cd4bfa",
+    "4638920de5b71045",
+    "0914e81ef9733cdf",
+    "568cea3ab43fb092",
+    "d1c97efd3062494d",
+    "a75333e763ede1a5",
+    "ffd7434ae17b82a8",
+    "655553521e48c5fe",
+    "562d66e714e8e012",
+    "fe51dc8d10ce526c",
+    "a19b532efa305f3b",
+    "3d6c38cee21eb557",
+    "ffcfcf0fe6dd20fa",
+    "917cd7b7bb264fb8",
+    "44cec5468c05178f",
+    "964dbb89c6b6068c",
+    "0253fdbb1e4a82f8",
+    "cdbd9ba09ec5f04f",
+    "e83d3d18be3957ec",
+    "0a3e121ef838544a",
+    "031f1e01af9dd7f2",
+    "3990097d413d881b",
+    "362406409d62753d",
+    "7d2232073c838c0d",
+    "c17cea8645f10c2f",
+    "19413aba3eeba0de",
+    "e498c2d8470bbac2",
+    "8b36e6742003133d",
+    "c7ee84820d0da0e2",
+    "127868c35f86a117",
+    "2e84e21d7b7b2eb9",
+    "9abb2bc199d48d51",
+    "944aabbd299715d6",
+    "245db1723deeb81d",
+    "38aea99f6984d018",
+    "3044daf07ee39727",
+    "4c90016c7ba8fa2b",
+    "27fa8ead134f6f6a",
+    "0d0760a9e80718a3",
+    "b5127b10b80658e8",
+    "4b4b8c499efcc08f",
+    "573b0be64af5da76",
+    "18f0c003965b8206",
+    "df674b8da5baf954",
+    "a87d694d7cbabb91",
+    "514ef33274532bd4",
+    "839cf540dd2a7ce8",
+    "7dc5f76b5478d6c0",
+    "f545872611a02a9f",
+    "3f2cd1a398fb05c4",
+    "25e2b94d8f7fe0db",
+    "e7847b5561c3ec61",
+    "a0e1a72e7c4e3a69",
+    "b6ab21322f720ce3",
+    "5b68a44f4b4bea6b",
+    "3bd51ab0a93918fc",
+    "a3d4abd8392c6a71",
+    "9bcd053ac9c9ac22",
+    "0856f800c4e338ca",
+    "4beb9d45eb3b895a",
+    "5389b89ad4986ccc",
+    "519c6d9b463bdcca",
+    "ce032ddf1e055055",
+    "97a4d2c1df310700",
+    "599dc59f171b66b2",
+    "dd000c96893af6c5",
+    "99d6ec1c808ef577",
+    "c78179b47f89f9c3",
+    "fe3100c33ef2414b",
+    "6cc447bc9e58b3e1",
+    "7e0ccba45a927941",
+    "87f63e90ff8efae8",
+    "780d7376ec783b58",
+    "497f1d16d525d6af",
+    "4ec86a6449aa5131",
+    "78087855ed9fd3a3",
+    "8bc6bea7d8c1c95d",
+    "1ef944acd9faaca2",
+    "16d0b6e644dd6297",
+    "7ea96e50811aac76",
+    "1d5138d61207f4aa",
+    "33b144919ea7c827",
+    "d2a04eb177005908",
+    "3d7d62e2cb104719",
+    "1a4d1512bf89c236",
+    "c1a71634c23bbaaf",
+    "b788b93bb321b289",
+    "1a35e8469ff4bea0",
+    "828116ef3572a1f0",
+    "3cd49d9d1a47c40d",
+    "de86f22a2e4b232f",
+    "73a3b8d59d36cf06",
+    "8bea15812ac74b68",
+    "435ce91fa836d92a",
+    "49a1cdbfc3ac00c7",
+    "ce15fa0f20fd01e1",
+    "b1506ffe25083493",
+    "9bd6b5a2424f39ed",
+    "245ac80f9e9bdae0",
+    "e46ffb5f28f33a30",
+    "dd1023391d30d0c7",
+    "d2060c163310bf03",
+    "90cd305d3cb19a3d",
+    "f4a6de2d65e093f9",
+    "3be67e3825ac08e0",
+    "2f06ccff0f24f1a1",
+    "50b1dbee8e593ae5",
+    "b4da1476295f8fff",
+    "8145c910a67a8a26",
+    "93bc1b723f55cdd2",
+    "17d8b8291e2509d3",
+    "bcc32b7d0340ee1f",
+    "6b00514ecf47f4eb",
+    "39f5a3a80c09dd75",
+    "e340aac2a93c4ef4",
+    "945c25a3a2989d6a",
+    "a5547d2bd15eb453",
+    "94d3532a205cbdde",
+    "95760492968d5215",
+    "d782ecf1a93c5f62",
+    "da2067207443c902",
+    "5feb4727fc2968e1",
+    "4e88ebcfdfeb7ec5",
+    "df49a6f4ef5924ac",
+    "211c9cb72ac5100b",
+    "8a080fdc722daafa",
+    "8164da8f69548c0d",
+    "744dacd3d19f6de2",
+    "af63df54d086f8e3",
+    "fde27bc5a0bd7552",
+    "8d90978a47971cf6",
+    "dcb2df3d791c2b62",
+    "2a4da588ce2ebb18",
+    "0d05aa37378d3fa0",
+    "1faed237a625dbb0",
+    "dc4b35adba4e8200",
+    "7d9a0f01f07ba16c",
+    "430aee73f975928c",
+    "63471a323015f2dc",
+    "41e8c967b17642f3",
+    "0b447b7cef2bcdaa",
+    "a379398b1ec87fb2",
+    "61ae6a1ba8928414",
+    "be737a5b3a901a2b",
+    "2adfd92d26ce83bc",
+    "f1f15a66e5cfac69",
+    "8595283350c85af3",
+    "228d80c25ec7514a",
+    "9ba28d5e5cec8342",
+    "ccedca4a973a12f6",
+    "e40e3e90594d3ea4",
+    "af7a28fffb4466da",
+    "64e211dd3744436f",
+    "36a9d509e6f3300b",
+    "3879f9ff2be7dfc6",
+    "a791e658e626efa8",
+    "d750a1795fa44c52",
+    "8fb09594d27775e3",
+    "ffdcb42d6dd36a96",
+    "5993b1038920b2e8",
+    "d20950cabd084ad3",
+    "7d8b4a024575b4f0",
+    "89bff9f861e407b4",
+    "1b5bee7283a50f01",
+    "2cc6065296dce6a6",
+    "718ad3b82a8e2641",
+    "811aa64c803b01f8",
+    "a02575574312b07b",
+    "701fbfbf9ad28581",
+    "c8b55731ef1acb69",
+    "4071a3c44294e3c8",
+    "5d437e414f404afe",
+    "84f5299ce502518e",
+    "1e329cb23861340b",
+    "8a2eb4a4edded52a",
+    "b19748ebe224f083",
+    "b08318fafffdff4b",
+    "f1b7a2da651b2e6a",
+    "f85d95e0f434ce79",
+    "d72ad7a1fe53843a",
+    "4ea7224ea56dc427",
+    "210bdf990d5eacb8",
+    "6fa95f3f9bc6da8b",
+    "ef85fc37ac5a7b57",
+    "13b22df0bbc34d18",
+    "0ea4efcddc232be4",
+    "240a7aad70132bc6",
+    "1ffdb3ac4bdbb553",
+    "27800cf0d52b6b78",
+    "6bfe53d0306bf3a0",
+    "f6c6d69c51fbe2e4",
+    "4e655ce5cc1f6f15",
+    "4f30a60ac0a958c6",
+    "f4b4df61ed511a48",
+    "54bca629e83a0163",
+    "a382468c482ecc9b",
+    "f4d4622c693a76e3",
+    "58ffb2793a7b18d0",
+    "748972b324b053e5",
+    "1f1465a444c4b6f3",
+    "3ccfb789674d70f0",
+    "dd35b248d332d4b2",
+    "62eb7a112974f5a7",
+    "e7e9e8dfa03fe20b",
+    "fb0a0219e8034aef",
+    "5e28374ab1275086",
+    "e1bf6be682e64f92",
+    "7176799fee32b907",
+    "191f9f05d51c6a11",
+    "b432ddd555c5c3fb",
+    "7eb35d3030fef40d",
+    "78ebf43a1367cc95",
+    "d8570a23ee8f2e5a",
+    "e52ae8e56bd62dd1",
+    "4b6e95c3c958dcdb",
+    "e647253922db8c24",
+    "f0a4136a06d0a5df",
+    "ae1495b4e9036832",
+    "953e804a572517d9",
+    "e82b0b6bc1a8204b",
+    "fca164c531254466",
+    "773c436057ddbfc8",
+    "260fc30276cab9e6",
+    "a9c956b1d5e9f469",
+    "e48216b222cddee3",
+    "df8f128567f93eb8",
+    "2d6f2b53067fed29",
+    "4904e348ecdaeda9",
+    "c3acdcbf7ffb35a9",
+    "5bdecd3e4e832378",
+    "bbbf61a199eedff0",
+    "6b1e6bdc90c67638",
+    "25b30ee106b6d1d8",
+    "5b70b08e9ffb83de",
+    "f8d61233146cbb38",
+    "0f6aeb9e6f66ecb7",
+    "95e87d95baeb2861",
+    "886bd690c5681587",
+    "e9ef5e4708000c46",
+    "999c74db855dc781",
+    "cb4f265b4726bc1a",
+    "b3d115d63e51f093",
+    "6c92a48bede70565",
+    "4b1345578a48cfcf",
+    "66c02ea608931a90",
+    "4bafda6978cb5a46",
+    "693b2559c9dd3d32",
+    "19974ac766c390bf",
+    "254ab45bd734d64c",
+    "a188fc964acd4137",
+    "1c7b4204da807884",
+    "638e92ca3bba291d",
+    "7711a65b4954b48f",
+    "e11fda7fa5146871",
+    "4704bdba5e89dad4",
+    "6a995d92d5eb9c65",
+    "85c37d093de60d25",
+    "dd4a9b09284e50f3",
+    "cfba8fb3e9e1cdf5",
+    "d92d0ce61018efa6",
+    "8f84d07f8a259a36",
+    "413baa0ddf041ce0",
+    "c5d46adeb4f6aba2"
+  ],
   "riskCases": {
     "RC_83970893aa10": {
       "caseId": "RC_83970893aa10",
-      "canonicalEventTitle": "호르무즈 해협 및 중동 해상 물류 공격 재발·위기 격화",
+      "canonicalEventTitle": "호르무즈 해협 및 홍해 해상 안보 위협과 컨테이너 용선료 급등",
       "assessmentStatus": "ALERT",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "firstSeen": "2026-08-21T07:17:02.338Z",
-      "lastUpdated": "2026-12-22T19:08:43.106Z",
-      "lastAnalyzed": "2026-12-22T19:08:43.106Z",
-      "riskType": "물류/지정학",
+      "lastUpdated": "2026-12-23T20:00:40.723Z",
+      "lastAnalyzed": "2026-12-23T20:00:40.723Z",
+      "riskType": "물류 및 해상안보",
       "facts": [
-        "호르무즈 해협 및 중동 수역에서 유조선 및 운송 선박에 대한 공격과 폭발 사건이 연이어 발생함.",
-        "유가(Brent)가 3~6% 이상 급등하고 해상 운송 위험 프레미엄이 재부상함.",
-        "사우디 인근 포트 공격 및 쿠웨이트 미군 기지/정유소 타격 소식이 보도됨."
+        "이란 유조선 화재, 미-이란 군사 갈등 및 후티 반군의 사우디 strike 주장 등으로 중동 해상 안보 위험 고조",
+        "컨테이너선 용선료(Containership charter rates)가 선박 부족 지속으로 코로나 팬데믹 이후 최고치 경신",
+        "중국, 중동 무역용 컨테이너 운임 스와프 상품 최초 출시"
       ],
       "inferences": [
-        "중동(GCC) 및 유럽행 해상 운송 경로의 항해 위험이 크게 증가함.",
-        "할증료(War Risk Surcharge) 부과 및 우회 운항(희망봉 우회)으로 인한 해상 운임 급등 및 운송 기간 연장이 불가피함."
+        "중동(GCC) 및 유럽 향 해상 운임(Ocean Freight Rate) 대폭 상승 및 할증료(War Risk Surcharge) 부과 가능성",
+        "GCC 노선 선복 확보 난항으로 인한 도금강판 수출 선적 지연 및 리드타임 증가"
       ],
       "assumptions": [
-        "해상 봉쇄 또는 선박 공격 위험이 지속될 경우 GCC 지역향 한국산 코일 수출 선적이 지연되거나 선복 확보가 어려워질 것임."
+        "홍해 및 호르무즈 해협 통항 불안이 향후 1~3개월간 해소되지 않을 것임"
       ],
       "missingEvidence": [
-        "컨테이너 및 벌크선선사들의 공식 운임 인상폭 및 희망봉 우회 노선 적용 여부"
+        "한국-중동/유럽 노선 국적선사(HMM 등)의 구체적인 비상 운임 할증료 인상 금액"
       ],
       "exposure": {
         "products": [
@@ -38,33 +439,30 @@
           "Europe"
         ],
         "routes": [
-          "Asia-GCC",
-          "Asia-Europe via Suez/Hormuz"
+          "Korea -> GCC",
+          "Korea -> Europe",
+          "China -> GCC"
         ],
         "tradeMeasures": []
       },
       "causalChain": [
         {
-          "step": "중동 해협 내 선박 피격 및 군사적 긴장 격화",
+          "step": "중동 안보 위시로 인한 해상 위협 및 컨테이너 용선료 급등 확정",
           "state": "CONFIRMED"
         },
         {
-          "step": "해운선사들의 전선 위험 할증료(War Risk Surcharge) 인상 및 운항 우회",
+          "step": "GCC 및 유럽 향 포워딩 운임 인상 및 선복 부족 발생",
           "state": "CONDITIONAL"
         },
         {
-          "step": "GCC 및 유럽향 수출 해상 운임 상승 및 리드타임 2~4주 지연",
+          "step": "수출 선적 지연, CFR 도달 원가 증가 및 수주 계약 미행 위험",
           "state": "CONDITIONAL"
-        },
-        {
-          "step": "수출 물류비 증가로 인한 도달 원가 상승 및 도착 지연에 따른 계약 클레임 위험 발생",
-          "state": "UNCONFIRMED"
         }
       ],
       "impactVectors": {
-        "price": "UP",
+        "price": "NEUTRAL",
         "cost": "UP",
-        "demand": "DOWN",
+        "demand": "NEUTRAL",
         "sales": "DOWN",
         "freight": "UP",
         "leadTime": "UP",
@@ -74,22 +472,22 @@
       },
       "scores": {
         "evidenceQuality": 2,
-        "exposureProximity": 2,
-        "causalStrength": 2,
+        "exposureProximity": 3,
+        "causalStrength": 3,
         "businessMateriality": 2,
         "urgency": 2
       },
-      "threat": "GCC 및 유럽향 표면처리강판(GI/GL/COLOR) 수출의 해상 운임 급등, 선복 부족, 납기 지연 및 현지 수요 위축.",
-      "opportunity": "중동 현지 재고 부족 시 근거리 또는 선제적 물류망 확보 물량에 대한 고단가 판매 기회.",
+      "threat": "GCC/유럽 향 CFR 바이어와의 운임 인상 마찰, 선적 납기 지연에 따른 계약 해제 risk",
+      "opportunity": "운임 인상 전 선복 사전 확보를 통한 납기 준수 시 경쟁사 대비 신뢰도 우위 확보",
       "timeHorizon": "NOW",
       "watchSignals": [
-        "주요 선사(HMM, Maersk 등)의 중동/유럽 노선 전쟁위험 할증료(WRS) 공지",
-        "호르무즈 해협 항행 전면 통제 여부"
+        "상하이컨테이너운임지수(SCFI) 중동 및 유럽 노선 운임",
+        "호르무즈 해협 통과 선박 보험료율 인상 발표"
       ],
-      "counterScenario": "외교적 중재로 지정학적 긴장이 빠르게 완화되거나 대체 운송 경로가 원활히 작동하는 경우.",
+      "counterScenario": "UN 및 국제사회의 중동 해상 안전 통로 확보 협상이 성과를 거두어 운임이 조기 안정을 찾는 경우",
       "suggestedActions": [
-        "GCC/유럽향 진행 중인 출하 건의 선복 상태 및 운임 조항(CIF/CFR 대 FOB 전환) 점검",
-        "바이어와의 납기 인도 조건 및 물류비 부담 주체 사전 협의"
+        "GCC 및 유럽 향 선적 예정 물량의 선복 확보 상태 즉시 점검",
+        "CFR 조건 계약의 운임 변동분 바이어 재협상 및 FOB 조건 변경 검토"
       ],
       "evidenceFingerprints": [
         "31a61c76d3227b87",
@@ -3024,7 +3422,20 @@
         "20ea0f5e2d3c95fe",
         "36b5f6d4839beae4",
         "45b18034586690ba",
-        "28be0f249493ede1"
+        "28be0f249493ede1",
+        "4ec5051ad818a9ca",
+        "2d4cf9db7864743d",
+        "1fd59ceaf0892094",
+        "c3d9960f7900ccf8",
+        "9a6c29eb67ebae76",
+        "f89992f2ad6bed46",
+        "ab03afb533ebf2c9",
+        "3070151a5231a77a",
+        "4ac3f98098c5d3b6",
+        "25c8248a914ec006",
+        "2b5150d99593d934",
+        "c1340b6e06cd4bfa",
+        "4b4b8c499efcc08f"
       ],
       "evidenceIndices": [
         202,
@@ -3039,12 +3450,6 @@
         288
       ],
       "history": [
-        {
-          "date": "2026-12-14T22:43:41.200Z",
-          "status": "ALERT",
-          "severity": "HIGH",
-          "newEvidenceCount": 1
-        },
         {
           "date": "2026-12-15T14:23:51.642Z",
           "status": "ALERT",
@@ -3158,6 +3563,12 @@
           "status": "ALERT",
           "severity": "MEDIUM",
           "newEvidenceCount": 15
+        },
+        {
+          "date": "2026-12-23T20:00:40.723Z",
+          "status": "ALERT",
+          "severity": "HIGH",
+          "newEvidenceCount": 13
         }
       ]
     },
@@ -4930,127 +5341,6 @@
         }
       ]
     },
-    "RC_ae6de36105eb": {
-      "caseId": "RC_ae6de36105eb",
-      "canonicalEventTitle": "인도 철강사 표면처리강판 수출 확대 및 글로벌 OEM 계약 체결",
-      "assessmentStatus": "ALERT",
-      "severity": "MEDIUM",
-      "firstSeen": "2026-11-21T01:24:29.943Z",
-      "lastUpdated": "2026-12-09T06:21:02.132Z",
-      "lastAnalyzed": "2026-12-09T06:21:02.132Z",
-      "riskType": "시장경쟁",
-      "facts": [
-        "인도 철강 수출액이 3.8조 원 규모로 확대되는 등 인도 철강 업계의 해외 진출이 가속화됨",
-        "인도 Manaksia Coated Metals가 글로벌 OEM 고객사 3곳과 800억 루피(약 8,000억 원) 규모의 표면처리강판 수출 MoU를 체결함"
-      ],
-      "inferences": [
-        "인도 도금/컬러강판 제조사들이 저렴한 소재 원가(러시아산 원료 및 자국 슬래브)를 기반으로 글로벌 OEM 장기 공급망 진입을 확대하고 있음",
-        "유럽, 중동, 아시아 시장에서 한국산 GI, GL, Color 강판과의 경쟁이 한층 격화될 것으로 예상됨"
-      ],
-      "assumptions": [
-        "인도산 표면처리강판의 품질 수준이 글로벌 OEM 가전/건자재 스펙을 충족하고 있음"
-      ],
-      "missingEvidence": [
-        "Manaksia MoU 대상 고객사의 국적 및 주요 수출 타깃 지역",
-        "인도산 도금강판의 세부 수출 오퍼 가격 및 도금량 스펙"
-      ],
-      "exposure": {
-        "products": [
-          "GI",
-          "GL",
-          "COLOR"
-        ],
-        "regions": [
-          "Europe",
-          "GCC",
-          "Asia"
-        ],
-        "routes": [],
-        "tradeMeasures": []
-      },
-      "causalChain": [
-        {
-          "step": "인도 철강사들의 대규모 해외 OEM 수출 MoU 체결 및 수출 확대",
-          "state": "CONFIRMED"
-        },
-        {
-          "step": "인도산 GI/GL/Color 강판의 글로벌 주요 시장 유입 확대",
-          "state": "CONDITIONAL"
-        },
-        {
-          "step": "유럽, 중동 등 주요 수출 시장에서 한국산 제품의 가격 압박 및 수주 경쟁 심화",
-          "state": "CONDITIONAL"
-        }
-      ],
-      "impactVectors": {
-        "price": "DOWN",
-        "cost": "NEUTRAL",
-        "demand": "NEUTRAL",
-        "sales": "DOWN",
-        "freight": "NEUTRAL",
-        "leadTime": "NEUTRAL",
-        "compliance": "NEUTRAL",
-        "competition": "UP",
-        "opportunity": "NEUTRAL"
-      },
-      "scores": {
-        "evidenceQuality": 2,
-        "exposureProximity": 2,
-        "causalStrength": 2,
-        "businessMateriality": 2,
-        "urgency": 1
-      },
-      "threat": "인도 철강사의 원가 우위를 바탕으로 한 글로벌 OEM 물량 잠식 및 한국산 표면처리강판 마진 축소",
-      "opportunity": "인도산 제품의 급격한 수입 증가로 유럽 등 주요국에서 인도산 반덤핑 규제가 강화될 경우 대체 기회 발굴",
-      "timeHorizon": "1-3_MONTHS",
-      "watchSignals": [
-        "인도 철강사의 월별 표면처리강판(GI/Color) 수출 통계",
-        "주요 OEM 바이어의 인도산 소재 채택 비율 확대 동향"
-      ],
-      "counterScenario": "인도 내수 철강 demand 폭증으로 인도 제조사들이 해외 수출 물량을 줄이고 내수로 전환할 가능성",
-      "suggestedActions": [
-        "기존 글로벌 OEM 바이어와의 고품질·단납기·밀착 서비스 중심의 수주 방어 전략 수립",
-        "인도산 제강사들과의 삼국간 무역 오퍼 가능성 검토"
-      ],
-      "evidenceFingerprints": [
-        "b40b61915f8f0f94",
-        "e07ea734028344b4",
-        "2bed67c022d28bd7",
-        "dcce96a642be5bb2",
-        "19cb10a031e2bad3",
-        "f429f536884207d0",
-        "310ed7c4fda450cb"
-      ],
-      "evidenceIndices": [
-        344
-      ],
-      "history": [
-        {
-          "date": "2026-11-21T01:24:29.943Z",
-          "status": "WATCH",
-          "severity": "MEDIUM",
-          "newEvidenceCount": 1
-        },
-        {
-          "date": "2026-11-22T07:17:30.511Z",
-          "status": "WATCH",
-          "severity": "MEDIUM",
-          "newEvidenceCount": 3
-        },
-        {
-          "date": "2026-12-04T15:55:37.370Z",
-          "status": "WATCH",
-          "severity": "MEDIUM",
-          "newEvidenceCount": 1
-        },
-        {
-          "date": "2026-12-09T06:21:02.132Z",
-          "status": "ALERT",
-          "severity": "MEDIUM",
-          "newEvidenceCount": 2
-        }
-      ]
-    },
     "RC_e7e606b423c4": {
       "caseId": "RC_e7e606b423c4",
       "canonicalEventTitle": "중국 해관의 열연 및 도금강판 수출 통관 검사 강화 및 수출 급증",
@@ -5587,115 +5877,6 @@
           "date": "2026-12-13T22:43:23.868Z",
           "status": "ALERT",
           "severity": "MEDIUM",
-          "newEvidenceCount": 2
-        }
-      ]
-    },
-    "RC_c1434301dfaa": {
-      "caseId": "RC_c1434301dfaa",
-      "canonicalEventTitle": "베트남 강재 생산 설비 증설 및 수출 확대",
-      "assessmentStatus": "WATCH",
-      "severity": "LOW",
-      "firstSeen": "2026-12-05T14:15:35.541Z",
-      "lastUpdated": "2026-12-09T06:21:02.132Z",
-      "lastAnalyzed": "2026-12-09T06:21:02.132Z",
-      "riskType": "경쟁 환경",
-      "facts": [
-        "베트남의 10개월간 철강 수출액이 약 70억 달러에 달함",
-        "Vingroup의 VinMetal이 2개 철강 생산 라인 계약을 체결함"
-      ],
-      "inferences": [
-        "베트남 신규 철강 라인 증설로 아세안 지역 내 표면처리강판 공급이 확대될 가능성이 있음",
-        "글로벌 무역장벽 강화 속에서 베트남산 강재의 삼국간 무역 및 수출 물량이 증가할 수 있음"
-      ],
-      "assumptions": [
-        "VinMetal의 신규 라인이 CRC 또는 도금강판 생산 설비를 포함함"
-      ],
-      "missingEvidence": [
-        "신규 라인의 정확한 세부 제품군(HRC/CRC/도금강판 여부)",
-        "신규 라인의 가동 시점 및 연간 생산 능력"
-      ],
-      "exposure": {
-        "products": [
-          "CRC",
-          "GI",
-          "GL"
-        ],
-        "regions": [
-          "Asia"
-        ],
-        "routes": [
-          "Vietnam -> ASEAN"
-        ],
-        "tradeMeasures": []
-      },
-      "causalChain": [
-        {
-          "step": "베트남 VinMetal 신규 철강 생산 라인 계약 체결",
-          "state": "CONFIRMED"
-        },
-        {
-          "step": "베트남 내 표면처리강판 생산 능력 및 수출 물량 증가",
-          "state": "CONDITIONAL"
-        },
-        {
-          "step": "아세안 시장 내 한국산 CRC/GI/GL과의 가격 경쟁 심화",
-          "state": "UNCONFIRMED"
-        }
-      ],
-      "impactVectors": {
-        "price": "DOWN",
-        "cost": "NEUTRAL",
-        "demand": "NEUTRAL",
-        "sales": "DOWN",
-        "freight": "NEUTRAL",
-        "leadTime": "NEUTRAL",
-        "compliance": "NEUTRAL",
-        "competition": "UP",
-        "opportunity": "NEUTRAL"
-      },
-      "scores": {
-        "evidenceQuality": 1,
-        "exposureProximity": 2,
-        "causalStrength": 1,
-        "businessMateriality": 1,
-        "urgency": 0
-      },
-      "threat": "아세안 시장에서 베트남산 저가 표면처리강판 공급 확대로 한국산 수출 입지 축소 및 가격 하락 압박",
-      "opportunity": "베트남산 소재를 활용한 삼국간 무역(Triangular Trade) 소싱 기회 발굴",
-      "timeHorizon": "LONG_TERM",
-      "watchSignals": [
-        "VinMetal 신규 라인 준공 시기 및 세부 제품군",
-        "베트남 철강 수출 규제 및 반덤핑 조사 동향"
-      ],
-      "counterScenario": "베트남 내수 건설 수요 급증으로 수출 여력이 흡수되거나 글로벌 반덤핑 규제로 수출길이 막힐 경우",
-      "suggestedActions": [
-        "베트남 신규 설비 제품군 확인 및 아세안 유통가 동향 모니터링",
-        "베트남산 소재 삼국간 무역 활용 가능성 검토"
-      ],
-      "evidenceFingerprints": [
-        "9f731019bd532d29",
-        "e9fb7298595059a4",
-        "32cc39d25e820f5a",
-        "1aaf1fc68f18af38",
-        "33b9188d24a9b217"
-      ],
-      "evidenceIndices": [
-        37,
-        95,
-        151
-      ],
-      "history": [
-        {
-          "date": "2026-12-05T14:15:35.541Z",
-          "status": "WATCH",
-          "severity": "LOW",
-          "newEvidenceCount": 3
-        },
-        {
-          "date": "2026-12-09T06:21:02.132Z",
-          "status": "WATCH",
-          "severity": "LOW",
           "newEvidenceCount": 2
         }
       ]
@@ -6390,519 +6571,6 @@
         }
       ]
     },
-    "RC_b02fee593f07": {
-      "caseId": "RC_b02fee593f07",
-      "canonicalEventTitle": "영국 TRA, 인도·튀르키예산 표면처리강판 반덤핑 조사 개시",
-      "assessmentStatus": "WATCH",
-      "severity": "MEDIUM",
-      "firstSeen": "2026-12-09T06:21:02.132Z",
-      "lastUpdated": "2026-12-09T06:21:02.132Z",
-      "lastAnalyzed": "2026-12-09T06:21:02.132Z",
-      "riskType": "통상정책",
-      "facts": [
-        "영국 무역구제청(TRA)이 인도 및 튀르키예산 표면처리강판(coated steel)에 대한 반덤핑 조사를 개시함",
-        "영국 철강업계는 인도 및 튀르키예 제강사들이 러시아산 저가 원료를 사용하여 원가 우위를 점하고 있다고 제기함"
-      ],
-      "inferences": [
-        "인도 및 튀르키예산 제품에 덤핑 관세가 부과될 경우 영국 시장 내 해당 국가산 제품의 가격 경쟁력이 약화될 수 있음",
-        "한국산 표면처리강판이 대관할 수 있는 시장 기회가 발생하는 동시에, 우회 수입 경계 강화 등 유럽 규제 확산 가능성이 존재함"
-      ],
-      "assumptions": [
-        "한국산 표면처리강판은 이번 영국 TRA 반덤핑 조사 대상에 포함되지 않았음"
-      ],
-      "missingEvidence": [
-        "조사 대상 정확한 HS 코드 및 한국산 포함 여부 세부 내역",
-        "예비판정 및 최종판정 예상 시점과 잠정 관세율"
-      ],
-      "exposure": {
-        "products": [
-          "GI",
-          "GL",
-          "COLOR"
-        ],
-        "regions": [
-          "Europe"
-        ],
-        "routes": [
-          "Korea to Europe"
-        ],
-        "tradeMeasures": [
-          "Anti-Dumping"
-        ]
-      },
-      "causalChain": [
-        {
-          "step": "영국 TRA가 인도 및 튀르키예산 표면처리강판 반덤핑 조사 개시",
-          "state": "CONFIRMED"
-        },
-        {
-          "step": "인도/튀르키예산 강판에 잠정/최종 반덤핑 관세 부과",
-          "state": "CONDITIONAL"
-        },
-        {
-          "step": "영국 시장 내 인도·튀르키예산 공급량 감소 및 수입 단가 상승",
-          "state": "CONDITIONAL"
-        },
-        {
-          "step": "한국산 GI/GL/Color 강판의 영국 향 반사 이익 및 대체 수주 확대",
-          "state": "UNCONFIRMED"
-        }
-      ],
-      "impactVectors": {
-        "price": "UP",
-        "cost": "NEUTRAL",
-        "demand": "UP",
-        "sales": "UP",
-        "freight": "NEUTRAL",
-        "leadTime": "NEUTRAL",
-        "compliance": "NEUTRAL",
-        "competition": "DOWN",
-        "opportunity": "UP"
-      },
-      "scores": {
-        "evidenceQuality": 1,
-        "exposureProximity": 2,
-        "causalStrength": 2,
-        "businessMateriality": 2,
-        "urgency": 1
-      },
-      "threat": "유럽 지역 전반으로 철강 무역 장벽이 확대되어 한국산 제품에 대한 모니터링 강화 및 통상 검증 부담 증가",
-      "opportunity": "영국 시장 내 강력한 경쟁자인 인도·튀르키예산 강판의 공급 차질 시 한국산 표면처리강판 반사이익 및 점유율 확대 가능",
-      "timeHorizon": "3-6_MONTHS",
-      "watchSignals": [
-        "영국 TRA의 예비판정 결과 및 잠정 관세율 발표",
-        "인도/튀르키예 철강사의 영국 향 물량 전이(diverting) 추이"
-      ],
-      "counterScenario": "영국 TRA가 덤핑 혐의를 기각하거나 낮은 관세율을 적용할 경우 시장 지형 변화는 미미할 것임",
-      "suggestedActions": [
-        "영국 바이어 대상 인도/튀르키예산 대체 물량 관련 한국산 GI/GL 프리미엄 공급 타당성 타진",
-        "영국 TRA 조사 대상 HS 코드와 자사 수출 품목 간 일치 여부 재확인"
-      ],
-      "evidenceFingerprints": [
-        "de2d177666be96b1"
-      ],
-      "evidenceIndices": [
-        2
-      ],
-      "history": [
-        {
-          "date": "2026-12-09T06:21:02.132Z",
-          "status": "WATCH",
-          "severity": "MEDIUM",
-          "newEvidenceCount": 1
-        }
-      ]
-    },
-    "RC_f283c9aff6fe": {
-      "caseId": "RC_f283c9aff6fe",
-      "canonicalEventTitle": "대만, 냉간압연강판(CRC) 반덤핑 조사 추진",
-      "assessmentStatus": "WATCH",
-      "severity": "LOW",
-      "firstSeen": "2026-12-09T06:21:02.132Z",
-      "lastUpdated": "2026-12-09T06:21:02.132Z",
-      "lastAnalyzed": "2026-12-09T06:21:02.132Z",
-      "riskType": "통상정책",
-      "facts": [
-        "대만 당국이 판재류 통상 보호 조치 강화를 위해 냉간압연강판(CRC) 반덤핑 조사를 진행/예정 중임"
-      ],
-      "inferences": [
-        "대만의 CRC 반덤핑 조사는 대만으로의 CRC 직접 수출 및 아시아 역내 판재류 수급 흐름에 제약을 가할 수 있음",
-        "대만 내 재가공업체(리롤러)들의 원자재 조달선 변화로 삼국간 무역(Triangular Trade) 구조에 영향을 줄 수 있음"
-      ],
-      "assumptions": [
-        "한국산 CRC가 대만 반덤핑 조사의 핵심 제재 대상에 포함되었는지 여부는 유동적임"
-      ],
-      "missingEvidence": [
-        "대만 경제부 및 재무부의 공식 반덤핑 조사 개시 공고문",
-        "조사 대상 피소 국가(중국, 한국, 베트남 등) 명단 및 대상 규격"
-      ],
-      "exposure": {
-        "products": [
-          "CRC"
-        ],
-        "regions": [
-          "Asia"
-        ],
-        "routes": [
-          "Korea to Asia",
-          "Triangular Trade"
-        ],
-        "tradeMeasures": [
-          "Anti-Dumping"
-        ]
-      },
-      "causalChain": [
-        {
-          "step": "대만, CRC 반덤핑 조사 개시 및 통상 보호 조치 확대 추진",
-          "state": "CONFIRMED"
-        },
-        {
-          "step": "역내 주요 CRC 공급국에 대한 반덤핑 관세 부과 결정",
-          "state": "CONDITIONAL"
-        },
-        {
-          "step": "대만 향 CRC 수출 위축 및 삼국간 무역을 통한 대만 재가공용 수입 차질",
-          "state": "UNCONFIRMED"
-        }
-      ],
-      "impactVectors": {
-        "price": "NEUTRAL",
-        "cost": "NEUTRAL",
-        "demand": "DOWN",
-        "sales": "DOWN",
-        "freight": "NEUTRAL",
-        "leadTime": "NEUTRAL",
-        "compliance": "UP",
-        "competition": "UP",
-        "opportunity": "NEUTRAL"
-      },
-      "scores": {
-        "evidenceQuality": 1,
-        "exposureProximity": 2,
-        "causalStrength": 1,
-        "businessMateriality": 1,
-        "urgency": 1
-      },
-      "threat": "대만 향 CRC 수출 물량 차질 및 대만 거점 삼국간 무역 가공 수송망에 대한 통상 규제 위험",
-      "opportunity": "대만 내 경쟁국 CRC 수입 규제 시 한국산 고품질 CRC의 대체 수요 확보 가능성",
-      "timeHorizon": "1-3_MONTHS",
-      "watchSignals": [
-        "대만 무역위원회(ITC)의 공식 AD 조사 개시 공고",
-        "피소 대상 국적에 한국 포함 여부"
-      ],
-      "counterScenario": "조사 대상이 중국산 등 일부 국가로 한정될 경우 한국산 CRC는 반사이익을 얻을 수 있음",
-      "suggestedActions": [
-        "대만 거래처 대상 CRC 수출 물량 및 계약 계약 형태 점검",
-        "삼국간 무역 건 중 대만 경유/가공 물량의 원산지 증명 구조 사전 점검"
-      ],
-      "evidenceFingerprints": [
-        "5cb63865b84f048c"
-      ],
-      "evidenceIndices": [
-        68
-      ],
-      "history": [
-        {
-          "date": "2026-12-09T06:21:02.132Z",
-          "status": "WATCH",
-          "severity": "LOW",
-          "newEvidenceCount": 1
-        }
-      ]
-    },
-    "RC_296323233890": {
-      "caseId": "RC_296323233890",
-      "canonicalEventTitle": "한국 정부, AI 활용 불법 우회수출 및 환적화물 단속 강화",
-      "assessmentStatus": "ALERT",
-      "severity": "MEDIUM",
-      "firstSeen": "2026-12-09T06:21:02.132Z",
-      "lastUpdated": "2026-12-09T06:21:02.132Z",
-      "lastAnalyzed": "2026-12-09T06:21:02.132Z",
-      "riskType": "규제",
-      "facts": [
-        "정부 및 관세청이 한국을 거치는 불법 우회수출을 막기 위해 관세제도 개선 추진",
-        "'무늬만 한국산' 상품을 적발하기 위해 AI 기반 환적화물 선별 및 검사 시스템 강화"
-      ],
-      "inferences": [
-        "한국을 경유하거나 한국에서 일부 가공하여 재수출하는 삼국간 무역(Triangular Trade) 거래 시 원산지 검증 및 서류 심사가 매우 엄격해질 것임",
-        "원산지 요건 미달 시 세관 통관 지연, 과태료 부과, 우회수출 판정 위험이 높아짐"
-      ],
-      "assumptions": [
-        "당사의 정상적인 한국산 수출은 영향이 적으나, 삼국간/환적 거래는 행정 검증 절차 증가가 불가피함"
-      ],
-      "missingEvidence": [
-        "철강 품목에 적용되는 구체적인 원산지 실질적 가공 기준(HS 코드 4단위 변경 여부 등)",
-        "단속 대상 집중 품목 및 세부 세관 검사 지침"
-      ],
-      "exposure": {
-        "products": [
-          "CRC",
-          "GI",
-          "GL",
-          "COLOR"
-        ],
-        "regions": [
-          "Korea Export",
-          "Asia"
-        ],
-        "routes": [
-          "Triangular Trade"
-        ],
-        "tradeMeasures": [
-          "Customs Audit",
-          "Rules of Origin"
-        ]
-      },
-      "causalChain": [
-        {
-          "step": "관세청, AI 도입 및 불법 우회수출/환적 화물 단속 정책 발표",
-          "state": "CONFIRMED"
-        },
-        {
-          "step": "세관의 환적 및 삼국간 무역 서류 심사 강화 및 현장 검사 비율 확대",
-          "state": "CONDITIONAL"
-        },
-        {
-          "step": "원산지 증명 미비 물량 통관 보류 및 소명 절차에 따른 통관 수수료/리드타임 증가",
-          "state": "CONDITIONAL"
-        }
-      ],
-      "impactVectors": {
-        "price": "NEUTRAL",
-        "cost": "UP",
-        "demand": "NEUTRAL",
-        "sales": "NEUTRAL",
-        "freight": "NEUTRAL",
-        "leadTime": "UP",
-        "compliance": "UP",
-        "competition": "NEUTRAL",
-        "opportunity": "NEUTRAL"
-      },
-      "scores": {
-        "evidenceQuality": 2,
-        "exposureProximity": 3,
-        "causalStrength": 2,
-        "businessMateriality": 2,
-        "urgency": 1
-      },
-      "threat": "삼국간 무역 및 환적 거래 진행 시 관세청 정밀 검사로 인한 통관 지연 및 원산지 법적 적합성 리스크",
-      "opportunity": "불법 우회업체 쇄신으로 정당한 한국산 철강재의 신뢰도 및 시장 건전성 제고",
-      "timeHorizon": "1-3_MONTHS",
-      "watchSignals": [
-        "관세청의 철강재 환적/재수출 가이드라인 발표",
-        "인천/부산 세관의 철강 품목 집중 검사 대상 지정 여부"
-      ],
-      "counterScenario": "단속 대상이 철강 외 타 산업군(전자/소비재 등)에 집중될 경우 철강 수입/환적 조사는 기존 수준 유지 가능",
-      "suggestedActions": [
-        "삼국간 무역 거래에 대한 원산지 판정(BOM, 가공공정) 정밀 컴플라이언스 점검",
-        "관세사 및 세무법인과 협업하여 우회수출 오인 방지를 위한 서류 표준화 작업 진행"
-      ],
-      "evidenceFingerprints": [
-        "43590250b5734919",
-        "4be2c91b09fbf69a"
-      ],
-      "evidenceIndices": [
-        154,
-        191
-      ],
-      "history": [
-        {
-          "date": "2026-12-09T06:21:02.132Z",
-          "status": "ALERT",
-          "severity": "MEDIUM",
-          "newEvidenceCount": 2
-        }
-      ]
-    },
-    "RC_9ea893a188de": {
-      "caseId": "RC_9ea893a188de",
-      "canonicalEventTitle": "EU CBAM 탄소장벽 및 환경 규제 강화에 따른 수출 부담",
-      "assessmentStatus": "ALERT",
-      "severity": "MEDIUM",
-      "firstSeen": "2026-12-09T06:21:02.132Z",
-      "lastUpdated": "2026-12-09T06:21:02.132Z",
-      "lastAnalyzed": "2026-12-09T06:21:02.132Z",
-      "riskType": "규제",
-      "facts": [
-        "EU 탄소국경조정제도(CBAM) 및 환경 규제가 철강, 자동차, 가전 등 한국 주요 수출 산업에 이중고로 작용",
-        "미국 관세 장벽에 이어 EU의 탄소 배출 규제 이행 단계가 점차 본격화되고 있음"
-      ],
-      "inferences": [
-        "EU 향 철강 수출 시 탄소 배출량 산정/검증 비용 및 장기적인 탄소 배출권 구매 비용 발생",
-        "고탄소 전炉/고로 기반 제품의 EU 수출 경쟁력 하락 및 인증 관련 컴플라이언스 비용 증가"
-      ],
-      "assumptions": [
-        "EU CBAM의 철강 품목 보고 및 향후 탄소비용 부담 정책이 예정대로 추진될 것임"
-      ],
-      "missingEvidence": [
-        "당사 거래 공급사(제강사/리롤러)의 제품별 직·간접 탄소 배출량 데이터 수집 완결 여부",
-        "EU 당국의 기본 배출계수 산정 및 인증 검증 기관 승인 현황"
-      ],
-      "exposure": {
-        "products": [
-          "CRC",
-          "GI",
-          "GL",
-          "COLOR"
-        ],
-        "regions": [
-          "Europe",
-          "US"
-        ],
-        "routes": [
-          "Korea to Europe",
-          "Korea to US"
-        ],
-        "tradeMeasures": [
-          "CBAM",
-          "Tariffs"
-        ]
-      },
-      "causalChain": [
-        {
-          "step": "EU CBAM 보고 의무 시행 및 탄소 규제 단계적 강화",
-          "state": "CONFIRMED"
-        },
-        {
-          "step": "한국 철강 수출업체의 탄소 배출량 데이터 산정 및 검증 비용 지속 발생",
-          "state": "CONFIRMED"
-        },
-        {
-          "step": "CBAM 인증서 구매 본격화 시 대EU 수출 단가 상승 및 마진 축소",
-          "state": "CONDITIONAL"
-        }
-      ],
-      "impactVectors": {
-        "price": "UP",
-        "cost": "UP",
-        "demand": "DOWN",
-        "sales": "DOWN",
-        "freight": "NEUTRAL",
-        "leadTime": "NEUTRAL",
-        "compliance": "UP",
-        "competition": "UP",
-        "opportunity": "NEUTRAL"
-      },
-      "scores": {
-        "evidenceQuality": 2,
-        "exposureProximity": 3,
-        "causalStrength": 2,
-        "businessMateriality": 2,
-        "urgency": 1
-      },
-      "threat": "EU CBAM 본격 이행에 따른 행정적 컴플라이언스 비용 증가 및 고탄소 강판의 가격 경쟁력 저하",
-      "opportunity": "저탄소 철강 원자재 확보 및 CBAM 대응 체계 선제 구축 시 EU 시장 내 차별화된 경쟁력 확보",
-      "timeHorizon": "3-6_MONTHS",
-      "watchSignals": [
-        "EU 집행위의 CBAM 이행법안 세부 수정안 발표",
-        "국내 밀(POSCO, 현대제철 등)의 저탄소 강재 프리미엄 및 배출량 인증서 발급 현황"
-      ],
-      "counterScenario": "EU가 철강업계의 반발이나 무역 마찰을 고려해 CBAM 비용 부과 시점을 유예할 가능성",
-      "suggestedActions": [
-        "EU 바이어 제출용 표면처리강판 탄소 배출량(Embedded Emissions) 산정 체계 점검",
-        "공급 밀별 저탄소 소재(스크랩 활용 전기로 열연 등) 수급 가능 여부 확인"
-      ],
-      "evidenceFingerprints": [
-        "b8cb5d28df8d4df0",
-        "0d247675a7a2bdf5"
-      ],
-      "evidenceIndices": [
-        89,
-        110
-      ],
-      "history": [
-        {
-          "date": "2026-12-09T06:21:02.132Z",
-          "status": "ALERT",
-          "severity": "MEDIUM",
-          "newEvidenceCount": 2
-        }
-      ]
-    },
-    "RC_7aee0cff0a6a": {
-      "caseId": "RC_7aee0cff0a6a",
-      "canonicalEventTitle": "국내 수입 열연강판(HRC) 반덤핑 청구 추진 및 업계 갈등",
-      "assessmentStatus": "ALERT",
-      "severity": "MEDIUM",
-      "firstSeen": "2026-12-09T06:21:02.132Z",
-      "lastUpdated": "2026-12-09T06:21:02.132Z",
-      "lastAnalyzed": "2026-12-09T06:21:02.132Z",
-      "riskType": "원자재 supply_chain",
-      "facts": [
-        "포스코(HRC 제조업체)와 동국씨엠 등 표면처리강판 재가공업체(리롤러) 간 수입 열연강판 반덤핑 제재를 둘러싼 입장 차이 발생",
-        "포스코는 저가 수입 HRC 덤핑 방지를 추진하나, 재가공업체는 원가 상승을 우려해 반대함"
-      ],
-      "inferences": [
-        "한국 무역위원회에 수입 HRC 반덤핑 조사가 개시되고 관세가 부과될 경우, 국내 리롤러의 소재 조달 원가가 직접적으로 상승함",
-        "소재(HRC) 가격 상승은 한국산 CRC, GI, GL, COLOR의 생산 원가를 올리고 해외 수출 경쟁력을 훼손시킬 위험이 높음"
-      ],
-      "assumptions": [
-        "국내 리롤러들은 수입산 HRC를 일정 비율 이상 혼용하여 원가 경쟁력을 유지하고 있음"
-      ],
-      "missingEvidence": [
-        "무역위원회(KTC)에 수입 HRC 반덤핑 제소 공식 접수 여부 및 대상국(중국, 일본 등)",
-        "제안된 예상 반덤핑 관세율 수준"
-      ],
-      "exposure": {
-        "products": [
-          "CRC",
-          "GI",
-          "GL",
-          "COLOR"
-        ],
-        "regions": [
-          "Korea Export"
-        ],
-        "routes": [
-          "Raw Material Supply"
-        ],
-        "tradeMeasures": [
-          "Anti-Dumping"
-        ]
-      },
-      "causalChain": [
-        {
-          "step": "포스코 등 제강사의 수입 HRC 반덤핑 제소 추진 및 업계 셈법 분열",
-          "state": "CONFIRMED"
-        },
-        {
-          "step": "산업부 무역위원회의 수입 HRC 반덤핑 조사 개시 결정",
-          "state": "CONDITIONAL"
-        },
-        {
-          "step": "수입 HRC 반덤핑 잠정관세 부과 및 국내 HRC 유통 가격 상승",
-          "state": "CONDITIONAL"
-        },
-        {
-          "step": "한국 리롤러의 GI/GL/Color 강판 제조원가 상승으로 글로벌 수출 마진 급감",
-          "state": "CONDITIONAL"
-        }
-      ],
-      "impactVectors": {
-        "price": "UP",
-        "cost": "UP",
-        "demand": "DOWN",
-        "sales": "DOWN",
-        "freight": "NEUTRAL",
-        "leadTime": "NEUTRAL",
-        "compliance": "NEUTRAL",
-        "competition": "UP",
-        "opportunity": "NEUTRAL"
-      },
-      "scores": {
-        "evidenceQuality": 2,
-        "exposureProximity": 3,
-        "causalStrength": 2,
-        "businessMateriality": 3,
-        "urgency": 1
-      },
-      "threat": "수입 HRC 반덤핑 관세 부과 시 소재 구매 원가 상승으로 한국산 표면처리강판의 해외 수출 가격 경쟁력 심각한 타격",
-      "opportunity": "국내 HRC 가격 안정화 시 리롤러의 원가 우위 지속 유지",
-      "timeHorizon": "1-3_MONTHS",
-      "watchSignals": [
-        "한국무역위원회(KTC)의 HRC 반덤핑 제소 접수 공지",
-        "철강협회 및 리롤러 업계 간 원자재 수급 모임 결과"
-      ],
-      "counterScenario": "정부나 산업계가 다운스트림 철강 수출 피해를 감안해 AD 제소를 철회하거나 무혐의 처분할 가능성",
-      "suggestedActions": [
-        "HRC 수입비중 높은 공급업체의 소재 수급 계약 구조 및 가격 연동 조건 점검",
-        "HRC 관세 부과 시 대비 대체 해외 소싱 라인(삼국간 무역용) 사전 조사"
-      ],
-      "evidenceFingerprints": [
-        "2be0cf3a6b63b3a1"
-      ],
-      "evidenceIndices": [
-        117
-      ],
-      "history": [
-        {
-          "date": "2026-12-09T06:21:02.132Z",
-          "status": "ALERT",
-          "severity": "MEDIUM",
-          "newEvidenceCount": 1
-        }
-      ]
-    },
     "RC_0975b96d0d18": {
       "caseId": "RC_0975b96d0d18",
       "canonicalEventTitle": "엔화 약세 지속 및 일본 철강사 수출 가격 경쟁력 강화",
@@ -7118,385 +6786,6 @@
           "date": "2026-12-17T22:26:43.782Z",
           "status": "WATCH",
           "severity": "MEDIUM",
-          "newEvidenceCount": 1
-        }
-      ]
-    },
-    "RC_079c3d9f9b82": {
-      "caseId": "RC_079c3d9f9b82",
-      "canonicalEventTitle": "터키 철강 업계의 중국산 철강 수입 규제 촉구",
-      "assessmentStatus": "WATCH",
-      "severity": "LOW",
-      "firstSeen": "2026-12-09T06:21:02.132Z",
-      "lastUpdated": "2026-12-09T06:21:02.132Z",
-      "lastAnalyzed": "2026-12-09T06:21:02.132Z",
-      "riskType": "무역 정책",
-      "facts": [
-        "터키 철강 업계 경영진이 저가 중국산 철강 수입 급증을 공개 비판함"
-      ],
-      "inferences": [
-        "터키 정부가 중국산 강재에 대한 반덤핑(AD) 또는 세이프가드 조사를 개시할 가능성이 증가함",
-        "터키로 향하던 중국산 강재 잉여 물량이 타 지역으로 우회하거나 터키산 강재의 EU/GCC 수출 오퍼가에 영향을 줄 수 있음"
-      ],
-      "assumptions": [
-        "터키 정부가 철강 업계의 요청을 수용하여 무역 구제 조치를 도입함"
-      ],
-      "missingEvidence": [
-        "터키 통상부의 공식 조사 개시 여부 및 대상 품목"
-      ],
-      "exposure": {
-        "products": [
-          "CRC",
-          "GI",
-          "GL"
-        ],
-        "regions": [
-          "Europe",
-          "GCC"
-        ],
-        "routes": [
-          "China -> Turkey",
-          "Turkey -> EU/GCC"
-        ],
-        "tradeMeasures": [
-          "Anti-dumping"
-        ]
-      },
-      "causalChain": [
-        {
-          "step": "터키 철강 업계의 중국산 철강 비판 및 정부 보호 요청",
-          "state": "CONFIRMED"
-        },
-        {
-          "step": "터키 정부의 중국산 철강 수입 규제 조사 개시",
-          "state": "UNCONFIRMED"
-        },
-        {
-          "step": "터키산 철강의 자국 점유율 회복 및 터키산 강재의 EU/GCC 수출 오퍼가 변동",
-          "state": "UNCONFIRMED"
-        }
-      ],
-      "impactVectors": {
-        "price": "NEUTRAL",
-        "cost": "NEUTRAL",
-        "demand": "NEUTRAL",
-        "sales": "NEUTRAL",
-        "freight": "NEUTRAL",
-        "leadTime": "NEUTRAL",
-        "compliance": "NEUTRAL",
-        "competition": "DOWN",
-        "opportunity": "UP"
-      },
-      "scores": {
-        "evidenceQuality": 1,
-        "exposureProximity": 1,
-        "causalStrength": 1,
-        "businessMateriality": 1,
-        "urgency": 1
-      },
-      "threat": "터키 시장 진입이 막힌 중국산 잉여 강재가 아시아/GCC 등 타 수출 시장으로 전이되어 가격 하락 유도",
-      "opportunity": "터키의 중국산 규제 시 터키산 원자재(HRC) 가격 변화 또는 삼국간 무역 지형 재편 기회",
-      "timeHorizon": "3-6_MONTHS",
-      "watchSignals": [
-        "터키 통상부의 중국산 철강 반덤핑 조사 개시 공고",
-        "터키 철강사의 EU/GCC 향 오퍼 가격 추이"
-      ],
-      "counterScenario": "터키 정부가 자국 내 물가 안정이나 산업 협력을 이유로 무역 규제 조치를 조기에 도입하지 않을 경우",
-      "suggestedActions": [
-        "터키 무역 규제 동향 모니터링",
-        "터키산 경쟁 제품의 EU 및 GCC 시장 내 오퍼가 추적"
-      ],
-      "evidenceFingerprints": [
-        "acb20f39f14d5d61"
-      ],
-      "evidenceIndices": [
-        132
-      ],
-      "history": [
-        {
-          "date": "2026-12-09T06:21:02.132Z",
-          "status": "WATCH",
-          "severity": "LOW",
-          "newEvidenceCount": 1
-        }
-      ]
-    },
-    "RC_6aad96e9627b": {
-      "caseId": "RC_6aad96e9627b",
-      "canonicalEventTitle": "2027년 일본 알루미늄 프리미엄 전망 발표",
-      "assessmentStatus": "WATCH",
-      "severity": "LOW",
-      "firstSeen": "2026-12-09T06:21:02.132Z",
-      "lastUpdated": "2026-12-09T06:21:02.132Z",
-      "lastAnalyzed": "2026-12-09T06:21:02.132Z",
-      "riskType": "원자재/부자재 비용",
-      "facts": [
-        "마루베니가 2027년 일본 알루미늄 프리미엄을 톤당 $100-$250 수준으로 전망함"
-      ],
-      "inferences": [
-        "알루미늄 프리미엄 고착화 시 갈바륨(GL: Al 55% 코팅) 생산 시 도금 원료비 부담이 장기적으로 지속될 수 있음"
-      ],
-      "assumptions": [
-        "아시아 알루미늄 프리미엄이 마루베니 전망 범위 내 상단 수준에서 형성됨"
-      ],
-      "missingEvidence": [
-        "2025-2026년 단기 알루미늄 프리미엄 타결 가격",
-        "GL 제조 원가 내 알루미늄 원가 비중의 실제 변동 폭"
-      ],
-      "exposure": {
-        "products": [
-          "GL"
-        ],
-        "regions": [
-          "Korea Export"
-        ],
-        "routes": [],
-        "tradeMeasures": []
-      },
-      "causalChain": [
-        {
-          "step": "마루베니의 2027년 일본 알루미늄 프리미엄 전망 발표",
-          "state": "CONFIRMED"
-        },
-        {
-          "step": "아시아 알루미늄 프리미엄 및 괴금 수입 원가 고착화",
-          "state": "CONDITIONAL"
-        },
-        {
-          "step": "갈바륨(GL) 도금 제조 원가 상승 및 GL 가격 할증 필요성 발생",
-          "state": "UNCONFIRMED"
-        }
-      ],
-      "impactVectors": {
-        "price": "UP",
-        "cost": "UP",
-        "demand": "NEUTRAL",
-        "sales": "NEUTRAL",
-        "freight": "NEUTRAL",
-        "leadTime": "NEUTRAL",
-        "compliance": "NEUTRAL",
-        "competition": "NEUTRAL",
-        "opportunity": "NEUTRAL"
-      },
-      "scores": {
-        "evidenceQuality": 2,
-        "exposureProximity": 2,
-        "causalStrength": 1,
-        "businessMateriality": 1,
-        "urgency": 0
-      },
-      "threat": "GL(갈바륨) 생산 시 알루미늄 부자재 원가 상승으로 인한 제조 마진 압박",
-      "opportunity": "원가 상승을 명분으로 GL 제품의 도금 프리미엄 인상 추진 가능",
-      "timeHorizon": "LONG_TERM",
-      "watchSignals": [
-        "분기별 일본 알루미늄 프리미엄(MJP) 타결가",
-        "LME 알루미늄 현물 및 선물 가격"
-      ],
-      "counterScenario": "글로벌 알루미늄 제련소 가동률 증가 및 공급 과잉으로 프리미엄이 하단($100 이하)에 안착할 경우",
-      "suggestedActions": [
-        "GL 도금 원가 내 알루미늄 비중 재점검",
-        "장기 알루미늄 도금 부자재 구매 계약 구조 검토"
-      ],
-      "evidenceFingerprints": [
-        "754487f79054262b"
-      ],
-      "evidenceIndices": [
-        173
-      ],
-      "history": [
-        {
-          "date": "2026-12-09T06:21:02.132Z",
-          "status": "WATCH",
-          "severity": "LOW",
-          "newEvidenceCount": 1
-        }
-      ]
-    },
-    "RC_336646b5b31e": {
-      "caseId": "RC_336646b5b31e",
-      "canonicalEventTitle": "한국 자동차 산업 내수 반등 및 수출 주춤 전망",
-      "assessmentStatus": "WATCH",
-      "severity": "LOW",
-      "firstSeen": "2026-12-09T06:21:02.132Z",
-      "lastUpdated": "2026-12-09T06:21:02.132Z",
-      "lastAnalyzed": "2026-12-09T06:21:02.132Z",
-      "riskType": "내수/수출 수요 변화",
-      "facts": [
-        "내년 한국 자동차 시장이 내수 반등과 수출 주춤을 겪으며 연산 400만 대 사수를 시험받음"
-      ],
-      "inferences": [
-        "자동차용 강재(내연기관/EV용 CRC, GI)의 국내 공급은 유지되나 자동차 수출용 철강 수요는 성장세가 꺾일 수 있음",
-        "국내 철강 제조밀의 자동차용 강판 물량이 일반 유통/수출 시장(CRC, GI)으로 전환 배정될 수 있음"
-      ],
-      "assumptions": [
-        "완성차 업체의 생산 대수가 수출 부진 영향으로 실제 하향 조정을 거침"
-      ],
-      "missingEvidence": [
-        "완성차 업체별 내년도 철강재 장기계약(LTA) 물량 변동",
-        "자동차용 강재의 일반 유통재 전환 물량 규모"
-      ],
-      "exposure": {
-        "products": [
-          "CRC",
-          "GI"
-        ],
-        "regions": [
-          "Korea Export"
-        ],
-        "routes": [],
-        "tradeMeasures": []
-      },
-      "causalChain": [
-        {
-          "step": "한국 완성차 수출 주춤 전망 및 자동차 생산 속도 조절",
-          "state": "CONFIRMED"
-        },
-        {
-          "step": "자동차용 고급 CRC/GI 국내 납품 물량 성장 둔화",
-          "state": "CONDITIONAL"
-        },
-        {
-          "step": "철강 제조사의 일반재 수출 쿼터 확대 및 국내외 유통가 하락 압박",
-          "state": "UNCONFIRMED"
-        }
-      ],
-      "impactVectors": {
-        "price": "DOWN",
-        "cost": "NEUTRAL",
-        "demand": "DOWN",
-        "sales": "DOWN",
-        "freight": "NEUTRAL",
-        "leadTime": "NEUTRAL",
-        "compliance": "NEUTRAL",
-        "competition": "UP",
-        "opportunity": "NEUTRAL"
-      },
-      "scores": {
-        "evidenceQuality": 1,
-        "exposureProximity": 2,
-        "causalStrength": 1,
-        "businessMateriality": 1,
-        "urgency": 1
-      },
-      "threat": "자동차용 강판 물량 일부가 일반 규격 CRC/GI 수출 시장으로 이탈하며 판가 하락 및 경쟁 심화",
-      "opportunity": "국내 제조밀로부터 수출용 잉여 물량(Allocation) 확보 용이",
-      "timeHorizon": "3-6_MONTHS",
-      "watchSignals": [
-        "월별 한국 자동차 생산 및 수출 통계",
-        "국내 대형 밀의 가전/자동차용 강판 할당량 변경 동향"
-      ],
-      "counterScenario": "북미/유럽 등 주요 시장으로의 한국 자동차 수출이 예상을 깨고 증가할 경우",
-      "suggestedActions": [
-        "밀별 수출 물량 할당(Allocation) 동향 모니터링",
-        "일반재 유통 가격 하락 대비 영업 대응 전략 수립"
-      ],
-      "evidenceFingerprints": [
-        "d0b77eae0fd5d401"
-      ],
-      "evidenceIndices": [
-        198
-      ],
-      "history": [
-        {
-          "date": "2026-12-09T06:21:02.132Z",
-          "status": "WATCH",
-          "severity": "LOW",
-          "newEvidenceCount": 1
-        }
-      ]
-    },
-    "RC_cd6b9eee881f": {
-      "caseId": "RC_cd6b9eee881f",
-      "canonicalEventTitle": "글로벌 전기요금 급등에 따른 철강사 수익성 및 감산 압박",
-      "assessmentStatus": "WATCH",
-      "severity": "LOW",
-      "firstSeen": "2026-12-09T06:21:02.132Z",
-      "lastUpdated": "2026-12-09T06:21:02.132Z",
-      "lastAnalyzed": "2026-12-09T06:21:02.132Z",
-      "riskType": "원자재/부자재 비용",
-      "facts": [
-        "전기요금 상승이 글로벌 철강사들의 마진과 생산량에 압박을 가하고 있음"
-      ],
-      "inferences": [
-        "전기로 기반 밀 및 도금/코팅 라인의 전력 비용 증가로 제조 원가가 상승함",
-        "유럽 및 아시아 고전기료 지역 철강사의 감산으로 글로벌 강재 오퍼 가격이 상승하거나 하단을 지지할 수 있음"
-      ],
-      "assumptions": [
-        "전기요금 인상 폭이 철강사의 가동 유지 임계 원가를 초과함"
-      ],
-      "missingEvidence": [
-        "지역별/국가별 전력 요금 인상 폭 및 철강사별 전용 전력 계약 조건"
-      ],
-      "exposure": {
-        "products": [
-          "CRC",
-          "GI",
-          "GL",
-          "COLOR"
-        ],
-        "regions": [
-          "Europe",
-          "Asia",
-          "Korea Export"
-        ],
-        "routes": [],
-        "tradeMeasures": []
-      },
-      "causalChain": [
-        {
-          "step": "글로벌 전력 비용 상승으로 철강사 마진 압박 보도",
-          "state": "CONFIRMED"
-        },
-        {
-          "step": "해외 및 국내 철강사(전기로, 코팅 라인) 가동 원가 증대",
-          "state": "CONDITIONAL"
-        },
-        {
-          "step": "글로벌 밀의 가격 인상 시도 또는 일부 감산에 따른 강재 수출가 하단 지지",
-          "state": "UNCONFIRMED"
-        }
-      ],
-      "impactVectors": {
-        "price": "UP",
-        "cost": "UP",
-        "demand": "NEUTRAL",
-        "sales": "NEUTRAL",
-        "freight": "NEUTRAL",
-        "leadTime": "NEUTRAL",
-        "compliance": "NEUTRAL",
-        "competition": "NEUTRAL",
-        "opportunity": "UP"
-      },
-      "scores": {
-        "evidenceQuality": 1,
-        "exposureProximity": 1,
-        "causalStrength": 1,
-        "businessMateriality": 1,
-        "urgency": 1
-      },
-      "threat": "자사 협력 가공/도금 공장의 전력비 증가에 따른 임가공 원가 상승 압박",
-      "opportunity": "글로벌 경쟁 철강사들의 원가 상승에 따른 오퍼가 인상으로 수출 판가 상승 호재 작용",
-      "timeHorizon": "1-3_MONTHS",
-      "watchSignals": [
-        "주요국(유럽, 일본, 한국 등) 산업용 전기요금 개정 공표",
-        "글로벌 전기로 밀 가동률 변화"
-      ],
-      "counterScenario": "에너지 가격 안정화 또는 정부의 산업용 전력 보조금 지급으로 비용 압박이 완화될 경우",
-      "suggestedActions": [
-        "가공/도금 공정 전력 원가 반영률 점검",
-        "글로벌 오퍼가 인상 시도 모니터링"
-      ],
-      "evidenceFingerprints": [
-        "b10c437852ba78ea"
-      ],
-      "evidenceIndices": [
-        67
-      ],
-      "history": [
-        {
-          "date": "2026-12-09T06:21:02.132Z",
-          "status": "WATCH",
-          "severity": "LOW",
           "newEvidenceCount": 1
         }
       ]
@@ -18176,25 +17465,26 @@
     },
     "RC_9f7f0fc9789a": {
       "caseId": "RC_9f7f0fc9789a",
-      "canonicalEventTitle": "중국 바오스틸 2027년 1월 내수 판재류 출하 가격 발표",
-      "assessmentStatus": "ALERT",
+      "canonicalEventTitle": "중국산 열연/도금재 저가 수출 확대에 따른 아시아 판재류 경쟁 심화",
+      "assessmentStatus": "WATCH",
       "severity": "MEDIUM",
       "firstSeen": "2026-12-14T04:25:39.277Z",
-      "lastUpdated": "2026-12-14T04:25:39.277Z",
-      "lastAnalyzed": "2026-12-14T04:25:39.277Z",
-      "riskType": "경쟁 / 시장 시세",
+      "lastUpdated": "2026-12-23T20:00:40.723Z",
+      "lastAnalyzed": "2026-12-23T20:00:40.723Z",
+      "riskType": "경쟁 심화",
       "facts": [
-        "중국 최대 강관/판재 제조사인 바오스틸(Baosteel)이 2027년 1월 판재류(Sheet & Plate) 내수 선물 판매 가격 정책을 발표함"
+        "중국산 철강 수출 저가 공세가 지속되며 아시아 지역 판재류(Flat Products) 및 봉형강 시장 구도를 재편 중",
+        "중국 내수 수요 둔화 및 철광석/철강 가격 압박 지속"
       ],
       "inferences": [
-        "바오스틸의 내수 내년 1월 가격 정책은 중국 철강사들의 수출 오퍼가 설정 및 아시아/중동 판재류 시세의 향방 기준(Benchmark)을 제공함"
+        "중국산 저가 CRC, GI, GL 오퍼 물량이 동남아시아(ASEAN) 및 중동(GCC) 시장으로 대량 유입 중",
+        "한국산 수출 판재류 제품과의 가격 격차가 벌어지며 삼국간 무역 및 직수출 수주 물량 압박"
       ],
       "assumptions": [
-        "안강, 본계 등 타 중국 고로사들이 바오스틸의 가격 조정 방향을 추종하여 수출 가격을 인상/인하할 것이다."
+        "중국 정부의 강력한 감산 규제나 추가 수출세 부과 조치가 당분간 없을 것임"
       ],
       "missingEvidence": [
-        "바오스틸의 품목별(CRC, GI, COLOR) 세부 인상/동결/인하 폭 금액",
-        "중국산 아시아/중동향 1-2월 인도분 수출 오퍼가 변경표"
+        "주요 동남아 국가(베트남, 인도네시아 등)의 중국산 도금재 대상 신규 반덤핑 발의 여부"
       ],
       "exposure": {
         "products": [
@@ -18207,54 +17497,61 @@
           "Asia",
           "GCC"
         ],
-        "routes": [],
+        "routes": [
+          "China -> ASEAN",
+          "China -> GCC",
+          "Korea -> ASEAN"
+        ],
         "tradeMeasures": []
       },
       "causalChain": [
         {
-          "step": "바오스틸 2027년 1월 내수 판재류 가격 정책 공식 발표",
+          "step": "중국 철강재 과잉 생산 및 저가 수출 지속 확정",
           "state": "CONFIRMED"
         },
         {
-          "step": "중국 기타 철강사들의 수출 오퍼가 동반 조정",
-          "state": "CONDITIONAL"
+          "step": "ASEAN/GCC 수입 시장 내 중국산 판재류 오퍼가 하락",
+          "state": "CONFIRMED"
         },
         {
-          "step": "아시아 및 GCC 시장 내 판재류 수입 수주 시세 형성",
+          "step": "한국산 도금강판 수출 가격 인하 압력 및 신규 수주 저하",
           "state": "CONDITIONAL"
         }
       ],
       "impactVectors": {
-        "price": "UNKNOWN",
-        "cost": "UNKNOWN",
+        "price": "DOWN",
+        "cost": "NEUTRAL",
         "demand": "NEUTRAL",
-        "sales": "NEUTRAL",
+        "sales": "DOWN",
         "freight": "NEUTRAL",
         "leadTime": "NEUTRAL",
         "compliance": "NEUTRAL",
         "competition": "UP",
-        "opportunity": "UNKNOWN"
+        "opportunity": "NEUTRAL"
       },
       "scores": {
-        "evidenceQuality": 2,
-        "exposureProximity": 2,
+        "evidenceQuality": 1,
+        "exposureProximity": 3,
         "causalStrength": 2,
         "businessMateriality": 2,
         "urgency": 1
       },
-      "threat": "바오스틸의 가격 인하 발표 시, 중국발 판재류 오퍼가 하락으로 아시아/중동 수주 시장 내 가격 경쟁 격화",
-      "opportunity": "바오스틸의 가격 인상/동결 발표 시, 글로벌 판재류 시장 하단 지지 및 수주 심리 개선 기회",
-      "timeHorizon": "1-3_MONTHS",
+      "threat": "아시아 및 중동 시장에서 중국산 밀(Mill)과의 가격 경합으로 마진 악화 및 계약 이탈 발생",
+      "opportunity": "중국산 소재(HRC)를 활용한 삼국간 가공/트레이딩 시 바잉 파워 확보",
+      "timeHorizon": "NOW",
       "watchSignals": [
-        "바오스틸 세부 품목별(CRC, GI 등) 조정 금액 데이터",
-        "중국 주요 2선 밀(Shougang, Benxi 등)의 1월 오퍼가 확정 발표"
+        "중국 열연/아연도금강판 주간 수출 오퍼가(FOB)",
+        "동남아 주요국 CFR 수입가 추이"
       ],
-      "counterScenario": "중국 철강사들이 내수 가격 조정에도 불구하고 수출 오퍼가는 덤핑/환율 변수로 달리 운용할 경우",
+      "counterScenario": "중국 대형 철강사들의 자율 감산 또는 감산 정책 강화로 수출 물량이 줄어드는 경우",
       "suggestedActions": [
-        "바오스틸 세부 인상/인하 폭 확인 후 아시아 및 GCC 바이어향 1분기 계약 가격 인상/인하 폭 결정"
+        "중국산 소재 활용 삼국간 트레이딩 구조 마진 점검",
+        "고부가가치 고내식 도금재(GL/COLOR) 중심 영업 전환"
       ],
       "evidenceFingerprints": [
-        "b0a543e83f544db6"
+        "b0a543e83f544db6",
+        "59c2e55843276352",
+        "e75fd0adc9972d25"
       ],
       "evidenceIndices": [
         55
@@ -18265,6 +17562,12 @@
           "status": "ALERT",
           "severity": "MEDIUM",
           "newEvidenceCount": 1
+        },
+        {
+          "date": "2026-12-23T20:00:40.723Z",
+          "status": "WATCH",
+          "severity": "MEDIUM",
+          "newEvidenceCount": 2
         }
       ]
     },
@@ -31243,6 +30546,632 @@
           "status": "WATCH",
           "severity": "MEDIUM",
           "newEvidenceCount": 1
+        }
+      ]
+    },
+    "RC_a5a920989b3d": {
+      "caseId": "RC_a5a920989b3d",
+      "canonicalEventTitle": "인도 철강 통상 환경 변화 및 EU/미국 대상 무역 협정·관세 추진",
+      "assessmentStatus": "WATCH",
+      "severity": "LOW",
+      "firstSeen": "2026-12-23T20:00:40.723Z",
+      "lastUpdated": "2026-12-23T20:00:40.723Z",
+      "lastAnalyzed": "2026-12-23T20:00:40.723Z",
+      "riskType": "통상 규제",
+      "facts": [
+        "인도-EU 자유무역협정이 2026년 12월 서명되어 2027년 발효 예정이라는 보도 발간",
+        "GTRI 보고서에 따르면 대미 인도 수출품의 53%가 17% 추가 관세 위험에 처해 있으며 40%만 면제 대상임",
+        "인도 산업협회(ASSOCHAM)가 2027-28 예산안을 앞두고 금속 산업 보호 및 관세 개혁 요구"
+      ],
+      "inferences": [
+        "인도산 철강재의 EU 무관세/저관세 접근성이 개선될 경우 유럽 시장 내 한국산 GI/GL/COLOR 제품과의 가격 경쟁 심화 가능성",
+        "미국의 대인도 관세 강화 시 인도산 도금재/열연 물량이 아시아 및 중동 시장으로 우회 수출될 위험 존재"
+      ],
+      "assumptions": [
+        "인도-EU FTA 세부 양허안에 철강 품목의 즉시 관세 철폐 또는 쿼터 완화가 포함될 것임"
+      ],
+      "missingEvidence": [
+        "인도-EU FTA 내 판재류(CRC, GI, GL, COLOR) 품목별 정확한 관세 감면 일품표 및 EU 수입 쿼터 반영 여부"
+      ],
+      "exposure": {
+        "products": [
+          "CRC",
+          "GI",
+          "GL",
+          "COLOR"
+        ],
+        "regions": [
+          "Europe",
+          "US"
+        ],
+        "routes": [
+          "India -> EU",
+          "India -> US",
+          "Korea -> EU"
+        ],
+        "tradeMeasures": [
+          "FTA",
+          "Tariff"
+        ]
+      },
+      "causalChain": [
+        {
+          "step": "인도-EU FTA 체결 및 대미 관세 부담 증가 발표",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "인도 철강사의 대EU 수출 가격 경쟁력 강화 확정",
+          "state": "UNCONFIRMED"
+        },
+        {
+          "step": "EU 시장 내 한국산 도금강판 수주 물량 침범 및 가격 하락 압력",
+          "state": "CONDITIONAL"
+        }
+      ],
+      "impactVectors": {
+        "price": "DOWN",
+        "cost": "NEUTRAL",
+        "demand": "NEUTRAL",
+        "sales": "DOWN",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "NEUTRAL",
+        "competition": "UP",
+        "opportunity": "NEUTRAL"
+      },
+      "scores": {
+        "evidenceQuality": 1,
+        "exposureProximity": 2,
+        "causalStrength": 1,
+        "businessMateriality": 1,
+        "urgency": 1
+      },
+      "threat": "인도산 도금/컬러강판의 EU 진출 여건이 개선되면 유럽 향 한국산 판재류 수주 가격 압박 및 점유율 감소 우려",
+      "opportunity": "대미 수출 차질을 겪는 인도산 제품의 유통 경로 변화를 모니터링하여 삼국간 무역 기회 탐색 가능",
+      "timeHorizon": "1-3_MONTHS",
+      "watchSignals": [
+        "인도-EU FTA 세부 철강 관세 양허표 발표",
+        "미국의 대인도 17% 추가 관세 최종 집행 여부"
+      ],
+      "counterScenario": "EU가 CBAM 및 기존 세이프가드 쿼터를 엄격하게 유지하여 인도산 철강의 추가 유입을 차단하는 경우",
+      "suggestedActions": [
+        "EU 향 한국산 도금강판 쿼터 소진율 점검 및 유럽 현지 유통가 추이 모니터링",
+        "인도산 열연/냉연 수출 오퍼가 추적하여 가격 격차 분석"
+      ],
+      "evidenceFingerprints": [
+        "6499bf0813cd4d9c",
+        "ed35edfff972233b",
+        "df674b8da5baf954",
+        "3f2cd1a398fb05c4"
+      ],
+      "evidenceIndices": [
+        1,
+        107,
+        181,
+        187
+      ],
+      "history": [
+        {
+          "date": "2026-12-23T20:00:40.723Z",
+          "status": "WATCH",
+          "severity": "LOW",
+          "newEvidenceCount": 4
+        }
+      ]
+    },
+    "RC_8a69a6b30204": {
+      "caseId": "RC_8a69a6b30204",
+      "canonicalEventTitle": "미국 무역확장법 232조 무연탄 관세 부과 및 반덤핑/상계관세 규제 강화",
+      "assessmentStatus": "INFO",
+      "severity": "LOW",
+      "firstSeen": "2026-12-23T20:00:40.723Z",
+      "lastUpdated": "2026-12-23T20:00:40.723Z",
+      "lastAnalyzed": "2026-12-23T20:00:40.723Z",
+      "riskType": "통상 규제",
+      "facts": [
+        "미국 정부가 무연탄(Anthracite Coal) 수입에 대해 무역확장법 232조에 따라 최대 100% 관세를 부과하기로 결정",
+        "미국 상무부/ITC의 알루미늄 포일, 파이프, 철근 등 다수 품목 대상 반덤핑/상계관세(AD/CVD) 연례 연례심사 진행 중"
+      ],
+      "inferences": [
+        "미국 내 고炉/전기로 및 원자재 처리 비용 상승으로 미국 전반의 원가 부담 증가 가능성",
+        "한국산 GI/GL/COLOR 제품에 직접적인 232조 관세 신규 추가는 없으나 미국 내 철강 가격 및 보호무역 기조 강화"
+      ],
+      "assumptions": [
+        "한국산 도금강판의 대미 232조 쿼터 체제에는 즉각적인 구조적 변화가 없음"
+      ],
+      "missingEvidence": [
+        "무연탄 관세 부과가 미국 내 고로 원가 및 현지 롤링 밀(Rolling Mill) 오퍼가에 미치는 구체적 영향 수준"
+      ],
+      "exposure": {
+        "products": [],
+        "regions": [
+          "US"
+        ],
+        "routes": [
+          "Korea -> US"
+        ],
+        "tradeMeasures": [
+          "Section 232",
+          "AD/CVD"
+        ]
+      },
+      "causalChain": [
+        {
+          "step": "미국, 무연탄 대상 232조 최대 100% 관세 부과 발표",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "미국 내 고로 및 철강 제련 원가 일부 상승",
+          "state": "CONDITIONAL"
+        },
+        {
+          "step": "한국산 대미 수출 판재류(GI/GL/COLOR) 직접적 규제 영향 발생",
+          "state": "UNCONFIRMED"
+        }
+      ],
+      "impactVectors": {
+        "price": "NEUTRAL",
+        "cost": "NEUTRAL",
+        "demand": "NEUTRAL",
+        "sales": "NEUTRAL",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "UP",
+        "competition": "NEUTRAL",
+        "opportunity": "NEUTRAL"
+      },
+      "scores": {
+        "evidenceQuality": 1,
+        "exposureProximity": 1,
+        "causalStrength": 1,
+        "businessMateriality": 0,
+        "urgency": 0
+      },
+      "threat": "미국 내 철강 통상 규제 전반의 강도가 높아짐에 따라 통상 리스크 관리 비용 상승",
+      "opportunity": "",
+      "timeHorizon": "LONG_TERM",
+      "watchSignals": [
+        "미국 232조 쿼터 운용 방식 변경 여부",
+        "미국 내 HRC/GI 현지 가격 유통가 변화"
+      ],
+      "counterScenario": "무연탄 관세 조치가 한국산 수출 도금재 품목과 관련성이 없어 영향이 소멸하는 경우",
+      "suggestedActions": [
+        "대미 수출 품목의 통상 규제 리스트 업데이트 및 규제 동향 단순 관찰"
+      ],
+      "evidenceFingerprints": [
+        "125cab30a6da3a45",
+        "b015ee8e8d457454",
+        "47b53e7b69b14697"
+      ],
+      "evidenceIndices": [
+        5,
+        15,
+        29
+      ],
+      "history": [
+        {
+          "date": "2026-12-23T20:00:40.723Z",
+          "status": "INFO",
+          "severity": "LOW",
+          "newEvidenceCount": 3
+        }
+      ]
+    },
+    "RC_cb713ad3d10a": {
+      "caseId": "RC_cb713ad3d10a",
+      "canonicalEventTitle": "알루미늄/아연 원자재 가격 하락 및 정련비·에너지 비용 변동성",
+      "assessmentStatus": "ALERT",
+      "severity": "MEDIUM",
+      "firstSeen": "2026-12-23T20:00:40.723Z",
+      "lastUpdated": "2026-12-23T20:00:40.723Z",
+      "lastAnalyzed": "2026-12-23T20:00:40.723Z",
+      "riskType": "원자재 가격",
+      "facts": [
+        "알루미늄 런던금속거래소(LME) 가격이 공급 과잉 우려로 약 15개월 만에 최저 수준으로 하락",
+        "알루미늄 현물 프리미엄(Spot Premium) 극심한 타이트 현상 이후 완화세",
+        "아연 및 납 제련소들은 에너지 비용, 정광(Concentrate) 공급 부족 및 리사이클링 이슈에 직면"
+      ],
+      "inferences": [
+        "갈바륨(GL: 알루미늄 55% 코팅) 생산에 투입되는 원자재 코스트 부담 완화",
+        "용융아연도금강판(GI) 및 갈바륨(GL) 부자재 원가 감소로 한국 제강사/도금강판 제조사의 마진 폭 확보 가능"
+      ],
+      "assumptions": [
+        "알루미늄 약세 기조가 향후 1~3개월간 유지될 것임"
+      ],
+      "missingEvidence": [
+        "국내 도금강판 제조사들의 아연/알루미늄 할증료(Surcharge) 조정 여부 및 시점"
+      ],
+      "exposure": {
+        "products": [
+          "GI",
+          "GL",
+          "COLOR"
+        ],
+        "regions": [
+          "Korea Export",
+          "Europe",
+          "GCC",
+          "Asia",
+          "US"
+        ],
+        "routes": [],
+        "tradeMeasures": []
+      },
+      "causalChain": [
+        {
+          "step": "알루미늄 LME 가격 하락 및 현물 프리미엄 완화 확정",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "GL/컬러강판 원자재 코스팅(Coating Cost) 감소",
+          "state": "CONDITIONAL"
+        },
+        {
+          "step": "도금강판 수출 오퍼가 반영 또는 제조 마진 개선",
+          "state": "CONDITIONAL"
+        }
+      ],
+      "impactVectors": {
+        "price": "DOWN",
+        "cost": "DOWN",
+        "demand": "NEUTRAL",
+        "sales": "NEUTRAL",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "NEUTRAL",
+        "competition": "NEUTRAL",
+        "opportunity": "UP"
+      },
+      "scores": {
+        "evidenceQuality": 2,
+        "exposureProximity": 3,
+        "causalStrength": 2,
+        "businessMateriality": 2,
+        "urgency": 1
+      },
+      "threat": "도금 부자재 가격 하락이 완제품(GL/GI) 수입 구매자들의 오퍼가 인하 요구로 빠르게 전이될 위험",
+      "opportunity": "GL 및 컬러강판 원가 절감을 통한 수출 스프레드 확대 및 가격 경쟁력 확보",
+      "timeHorizon": "WEEKS",
+      "watchSignals": [
+        "LME 알루미늄 및 아연 현물 가격 추이",
+        "포스코/현대제철 등 밀(Mill)의 엑스트라(Extra) 가격 조정 여부"
+      ],
+      "counterScenario": "아연 제련소 에너지 비용 상승으로 아연 가격이 급등하여 알루미늄 하락분을 상쇄하는 경우",
+      "suggestedActions": [
+        "GL 및 GI 원자재 코스팅 재산출 및 삼국간 무역 원가 경쟁력 업데이트",
+        "구매 시점 조절을 통한 코팅 부자재 저가 매입 전략 수립"
+      ],
+      "evidenceFingerprints": [
+        "c3b5fddc0223063c",
+        "8d4dc681b168aab0",
+        "2bd7c033e7c5fc74",
+        "36f7f006bc494650"
+      ],
+      "evidenceIndices": [
+        49,
+        77,
+        81,
+        134
+      ],
+      "history": [
+        {
+          "date": "2026-12-23T20:00:40.723Z",
+          "status": "ALERT",
+          "severity": "MEDIUM",
+          "newEvidenceCount": 4
+        }
+      ]
+    },
+    "RC_3b4f6be89460": {
+      "caseId": "RC_3b4f6be89460",
+      "canonicalEventTitle": "베트남 도금강판(Coated Steel) 업계 대상 글로벌 무역장벽 및 관세 확대",
+      "assessmentStatus": "WATCH",
+      "severity": "MEDIUM",
+      "firstSeen": "2026-12-23T20:00:40.723Z",
+      "lastUpdated": "2026-12-23T20:00:40.723Z",
+      "lastAnalyzed": "2026-12-23T20:00:40.723Z",
+      "riskType": "통상 규제 및 삼국간 무역",
+      "facts": [
+        "베트남 코팅강판(도금/컬러강판) 업체들이 글로벌 관세 장벽 확대 속에서 어려움을 겪고 있다는 언론 보도 확인"
+      ],
+      "inferences": [
+        "미국/EU 등 주요국이 베트남산 도금재에 대한 우회수입 조사 및 AD/CVD 규제를 강화 중임",
+        "한국 원자재(HRC/CRC)를 베트남으로 수출하여 가공 후 제3국으로 판매하는 삼국간(트라이앵글) 무역 경로의 규제 위험 고조"
+      ],
+      "assumptions": [
+        "베트남산 도금강판에 대한 주요 수입국의 무역제재 조치가 현실화되고 있음"
+      ],
+      "missingEvidence": [
+        "베트남 도금강판 업체에 제기된 특정 국가(미국, EU, 인도 등)의 구체적 반덤핑 판결 내용 및 관세율"
+      ],
+      "exposure": {
+        "products": [
+          "GI",
+          "GL",
+          "COLOR"
+        ],
+        "regions": [
+          "Asia",
+          "Korea Export"
+        ],
+        "routes": [
+          "Korea -> Vietnam -> US/EU",
+          "Vietnam -> US/EU"
+        ],
+        "tradeMeasures": [
+          "Anti-Dumping",
+          "Circumvention"
+        ]
+      },
+      "causalChain": [
+        {
+          "step": "베트남 도금강판 제조업체 대상 글로벌 관세 장벽 강화 보도 확인",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "베트남 현지 가공 공장의 제3국 수출 물량 감소 및 가동률 저하",
+          "state": "CONDITIONAL"
+        },
+        {
+          "step": "한국산 소재(HRC/CRC)의 베트남 향 삼국간 공급 물량 타격",
+          "state": "CONDITIONAL"
+        }
+      ],
+      "impactVectors": {
+        "price": "NEUTRAL",
+        "cost": "NEUTRAL",
+        "demand": "DOWN",
+        "sales": "DOWN",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "UP",
+        "competition": "NEUTRAL",
+        "opportunity": "UP"
+      },
+      "scores": {
+        "evidenceQuality": 1,
+        "exposureProximity": 3,
+        "causalStrength": 2,
+        "businessMateriality": 2,
+        "urgency": 1
+      },
+      "threat": "베트남을 거치는 삼국간 가공 무역 구조(한국 HRC -> 베트남 GI/COLOR -> EU/US)의 통상 리스크 급증",
+      "opportunity": "베트남산 경쟁력 약화 시 한국산 정통 원산지(Korea Origin) 도금재의 대EU/대미 수주 반사이익",
+      "timeHorizon": "1-3_MONTHS",
+      "watchSignals": [
+        "미국 상무부의 베트남산 도금강판 우회수입 조사 최종 판결",
+        "베트남향 한국산 HRC/CRC 수출 물량 변동"
+      ],
+      "counterScenario": "베트남 철강사들이 내수 시장 판매 확대나 신규 미규제 지역으로 수출 다변화에 성공하는 경우",
+      "suggestedActions": [
+        "베트남 연계 삼국간 무역 건의 원산지 증명 및 우회수입 규제 접촉 여부 전수 점검",
+        "한국 원산지 직접 수출 물량 확보 추진"
+      ],
+      "evidenceFingerprints": [
+        "ffd7434ae17b82a8",
+        "b6ab21322f720ce3"
+      ],
+      "evidenceIndices": [
+        144,
+        191
+      ],
+      "history": [
+        {
+          "date": "2026-12-23T20:00:40.723Z",
+          "status": "WATCH",
+          "severity": "MEDIUM",
+          "newEvidenceCount": 2
+        }
+      ]
+    },
+    "RC_fd0af87ed0e4": {
+      "caseId": "RC_fd0af87ed0e4",
+      "canonicalEventTitle": "인도 철강사 증설 및 컬러강판·자동차용 강판 신규 브랜드 출범",
+      "assessmentStatus": "ALERT",
+      "severity": "MEDIUM",
+      "firstSeen": "2026-12-23T20:00:40.723Z",
+      "lastUpdated": "2026-12-23T20:00:40.723Z",
+      "lastAnalyzed": "2026-12-23T20:00:40.723Z",
+      "riskType": "경쟁 심화",
+      "facts": [
+        "AM/NS India, 볼륨 시장을 겨냥한 새로운 컬러강판 브랜드 'Vivid' 출시 및 Hazira 자동차 강판 복합단지 가동",
+        "인도 정부, 2030년까지 연 생산능력 3억 톤 달성을 위해 매년 20~25MT 증설 목표 발표",
+        "인도 11월 철강 생산량 전년 대비 5% 증가(1,440만 톤)"
+      ],
+      "inferences": [
+        "인도 내 도금/컬러강판 자급률 상승으로 한국산 제품의 인도 내수 진출 여지 감소",
+        "인도 밀(Mill)들의 중동(GCC) 및 동남아(ASEAN) 시장 향 컬러강판 및 자동차용 GI/GA 수출 확대 가능성"
+      ],
+      "assumptions": [
+        "인도 신규 컬러강판 라인의 가동률이 빠르게 정상화되어 수출 물량이 출하될 것임"
+      ],
+      "missingEvidence": [
+        "AM/NS India 'Vivid' 브랜드의 중동/동남아 오퍼 가격대 및 세부 사양"
+      ],
+      "exposure": {
+        "products": [
+          "CRC",
+          "GI",
+          "COLOR"
+        ],
+        "regions": [
+          "Asia",
+          "GCC"
+        ],
+        "routes": [
+          "India -> GCC",
+          "India -> ASEAN"
+        ],
+        "tradeMeasures": []
+      },
+      "causalChain": [
+        {
+          "step": "인도 철강사 증설 및 AM/NS 컬러강판 브랜드 출시 확인",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "인도 내수 공급 과잉 물량의 해외(중동/아시아) 수출 타겟팅",
+          "state": "CONDITIONAL"
+        },
+        {
+          "step": "중동 및 아시아 컬러강판(COLOR) 시장에서 한국산 단가 인하 압박",
+          "state": "CONDITIONAL"
+        }
+      ],
+      "impactVectors": {
+        "price": "DOWN",
+        "cost": "NEUTRAL",
+        "demand": "NEUTRAL",
+        "sales": "DOWN",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "NEUTRAL",
+        "competition": "UP",
+        "opportunity": "NEUTRAL"
+      },
+      "scores": {
+        "evidenceQuality": 2,
+        "exposureProximity": 2,
+        "causalStrength": 2,
+        "businessMateriality": 2,
+        "urgency": 1
+      },
+      "threat": "중동/동남아 건축용 컬러강판 시장에서 인도산 저가 브랜드와의 수주 경합 심화",
+      "opportunity": "인도산 HRC/CRC 원자재 품질 향상 시 삼국간 무역용 조달원(Sourcing Source) 다변화 검토",
+      "timeHorizon": "3-6_MONTHS",
+      "watchSignals": [
+        "AM/NS India의 해외 컬러강판 수출 오퍼 제시 여부",
+        "중동 건재용 COLOR 강판 시장 내 인도산 점유율 변화"
+      ],
+      "counterScenario": "인도 내 인프라 및 인프라 건설 수요 급증으로 인도 밀들이 수출보다 내수 공급에 집중하는 경우",
+      "suggestedActions": [
+        "인도산 신규 컬러강판 샘플/스펙 모니터링 및 중동 바이어 오퍼가 비교",
+        "고기능성 차별화 컬러강판(프리미엄 갤러리/고내후성) 마케팅 강화"
+      ],
+      "evidenceFingerprints": [
+        "b98e3e191faba539",
+        "e50e5a0988b59627",
+        "29519d3c1cd4141f",
+        "a75333e763ede1a5",
+        "19413aba3eeba0de",
+        "573b0be64af5da76",
+        "18f0c003965b8206",
+        "25e2b94d8f7fe0db",
+        "e7847b5561c3ec61"
+      ],
+      "evidenceIndices": [
+        55,
+        106,
+        121,
+        143,
+        163,
+        179,
+        180,
+        188,
+        189
+      ],
+      "history": [
+        {
+          "date": "2026-12-23T20:00:40.723Z",
+          "status": "ALERT",
+          "severity": "MEDIUM",
+          "newEvidenceCount": 9
+        }
+      ]
+    },
+    "RC_0c30a3915a31": {
+      "caseId": "RC_0c30a3915a31",
+      "canonicalEventTitle": "사우디 아람코 강관 프로젝트 발주 및 중동 인프라 투자 지속",
+      "assessmentStatus": "WATCH",
+      "severity": "LOW",
+      "firstSeen": "2026-12-23T20:00:40.723Z",
+      "lastUpdated": "2026-12-23T20:00:40.723Z",
+      "lastAnalyzed": "2026-12-23T20:00:40.723Z",
+      "riskType": "수요 변동",
+      "facts": [
+        "사우디 스틸 파이프(SSP), 아람코와 4,640만 달러(약 1억 7,400만 리얄) 규모 석유/가스용 강관 공급 계약 체결",
+        "사우디 메디나 지식정원 프로젝트 등 대형 건설 프로젝트 디자인 계약 체결"
+      ],
+      "inferences": [
+        "사우디 비전 2030 및 에너지 인프라 투자가 견조하게 유지되고 있음을 시사",
+        "강관 제조용 열연(HRC) 수요 증가 및 인프라 프로젝트 관련 건재용 도금강판(GI/GL/COLOR) 수요 긍정적"
+      ],
+      "assumptions": [
+        "아람코 프로젝트 진행에 따라 건축/인프라용 판재류 수주 기회가 동반 확대될 것임"
+      ],
+      "missingEvidence": [
+        "해당 강관 프로젝트 외 건축/구조용 도금강판 발주 입찰 일정"
+      ],
+      "exposure": {
+        "products": [],
+        "regions": [
+          "GCC"
+        ],
+        "routes": [
+          "Korea -> GCC"
+        ],
+        "tradeMeasures": []
+      },
+      "causalChain": [
+        {
+          "step": "사우디 아람코 대형 강관 공급 계약 체결 확정",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "중동 현지 철강재 소비 및 인프라 건재 수요 견조 유지",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "한국산 도금강판(GI/COLOR)의 사우디 향 수주 환경 긍정적 작용",
+          "state": "CONDITIONAL"
+        }
+      ],
+      "impactVectors": {
+        "price": "UP",
+        "cost": "NEUTRAL",
+        "demand": "UP",
+        "sales": "UP",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "NEUTRAL",
+        "competition": "NEUTRAL",
+        "opportunity": "UP"
+      },
+      "scores": {
+        "evidenceQuality": 2,
+        "exposureProximity": 1,
+        "causalStrength": 1,
+        "businessMateriality": 1,
+        "urgency": 1
+      },
+      "threat": "강관(Pipe) 품목 중심 발주로 당사 주력 판재류(GI/GL/COLOR) 직접적 수혜 폭은 제한적일 수 있음",
+      "opportunity": "사우디 현지 건설/에너지 프로젝트 연계 GI/GL 판재류 바이어 대상 세일즈 확대",
+      "timeHorizon": "1-3_MONTHS",
+      "watchSignals": [
+        "사우디 아람코 관련 추가 건설/플랜트 입찰 공고",
+        "사우디 현지 도금강판 유통가 및 재고 수준"
+      ],
+      "counterScenario": "유가 하락으로 인한 사우디 정부의 인프라 프로젝트 연기 또는 예산 축소 조치가 시행되는 경우",
+      "suggestedActions": [
+        "사우디 파트너 바이어를 통한 건재용 도금재 수후 현황 파악",
+        "중동 향 판재류 타깃 마케팅 유지"
+      ],
+      "evidenceFingerprints": [
+        "0c531454dbf9fe35",
+        "fab92f7e07d2c6bb",
+        "11146ed8b57a1f29"
+      ],
+      "evidenceIndices": [
+        45,
+        48,
+        132
+      ],
+      "history": [
+        {
+          "date": "2026-12-23T20:00:40.723Z",
+          "status": "WATCH",
+          "severity": "LOW",
+          "newEvidenceCount": 3
         }
       ]
     }
