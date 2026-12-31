@@ -1,95 +1,234 @@
 {
-  "lastAnalyzedAt": "2026-12-31T07:05:49.158Z",
+  "lastAnalyzedAt": "2026-12-31T10:36:36.083Z",
   "analyzedFingerprints": [
+    "10733a993880ff81",
+    "1375f36bdfdebd08",
+    "0b937e02c6eb3b6a",
+    "554bfcafa3261fe8",
+    "1fc0afe1e03baf86",
+    "dd27f1bd711c9820",
+    "a54926cd65595f8b",
+    "529f5ba1cf6ba16e",
+    "446afa639ebe62e3",
+    "cc04fc59fabcd784",
+    "b148c91c1ed97aa6",
+    "e674fbea1f28656c",
+    "a3c9b2a153ae8b2e",
+    "242ada81c54959bc",
+    "0f1472916295950d",
+    "92aab755304233a0",
+    "09062f102f489195",
+    "6c3f0c82cbd4a16f",
+    "08e1ffa46bcb4d24",
+    "3874afa1255c195e",
+    "b42bd9ea9ccfe864",
+    "bac8b78d3256a4ef",
+    "a147f0d8099d17f1",
+    "5515a5c6531aa1bf",
+    "b0ea4c6fdceaa791",
+    "d4a32a5a1340ff72",
+    "5edc0b5319742ef8",
+    "d6c16904e2f66f46",
+    "26adc22911c32c6a",
+    "25359276d816ead3",
+    "f0af63b4180d3b20",
+    "23c601a2c31e0f14",
+    "c4fa49538fe92c9e",
+    "48783f0f20e29863",
+    "222bca4feb2fda95",
+    "5966293d9ccd580f",
+    "0be25f86250ebe9c",
+    "7e6454cd09173834",
+    "bddd34f2148ea263",
+    "2c68f4250bf7939f",
+    "cf57983250a4bbda",
+    "bd0d10d78a4fbc60",
+    "d51b61b009dd3c41",
+    "7f36df9392ba82da",
+    "b2c8c502c89e39f7",
+    "00e6ab22a5e873aa",
+    "61130b639a3fd082",
+    "38cb5773e7c6fa85",
+    "2de0ec38a2e0f077",
+    "eb5501b55ab43c2a",
+    "23e5fc40f9d23837",
+    "94fed95ee4a5407f",
+    "8b2a7a101171c06f",
+    "c62b8d3fd939d1c4",
+    "52a13838d5438d5e",
+    "fbd5b978e3548d94",
+    "88f913620154fb32",
+    "d5b9d89097f0aed7",
+    "2ff2b2a3a23bc112",
+    "63e8eee439df7afe",
+    "eea2614d470c9186",
+    "f7f67276503d3165",
+    "f8821f84cfdac513",
+    "7b54f60a401c95f1",
+    "7d34c13c88866a49",
+    "9bf2dd3c21acbf41",
+    "d8b76874870574d9",
+    "796a9080891bae14",
+    "70d7e3a6fc4ccec7",
+    "dd40194995afb630",
+    "eb6bc2cb0e01e28b",
+    "49c4c7235d0626ce",
+    "a65fae31429c3468",
+    "8f5e7f023585fc3c",
+    "e7dc45267c5cce9f",
+    "64c2a498a877c5d6",
+    "e0d51554c7405648",
+    "f9b775fcc47be194",
+    "3ed32679e8d7bdcc",
+    "e1c949f8f869ba72",
+    "4aee09b86fbb28be",
+    "e4a55b60fe21d82f",
+    "0f77985d53cd7be4",
+    "86a1f6644c148048",
+    "9a490f284e517925",
+    "077ceb46e79588b0",
+    "832234d32959ca60",
+    "acd61ff4a538fdec",
+    "436d517f6861a7f1",
+    "5f3659c43c245ba1",
+    "e004a8602b7c930b",
+    "4d87ec13a1952671",
+    "066e240a7439c49d",
+    "b37ac42738e9030c",
+    "d1adfdd9ac001cf0",
+    "92a7df7049fdb871",
+    "f7d3e48f740b380d",
+    "748990bab8da5488",
+    "bba61f652a79a65a",
+    "ac2fe1a6c36cc5d9",
+    "676a4c4927dcad04",
+    "f9698ee0c1903c32",
+    "286726c94606de8c",
+    "78330bbd84ecce38",
+    "919b8b3286fbae01",
+    "6b81f525a7edaaaf",
+    "14bb5ff22c60e106",
+    "300c6f05fe21c134",
+    "113921f1b9d3414d",
+    "ba498e68eceb9637",
+    "7016f9963efe11ce",
+    "20eba142605bb832",
+    "44e05385cfb75183",
+    "5a05752ab8b6ddcb",
     "0655959c72a2308a",
-    "cd48594dd1a99d88",
+    "35d2ec11f5620c17",
+    "a3b17685f8433fb5",
+    "b16b8a07a965c945",
+    "aad3f3f6d982f2ec",
+    "8995757a9140303c",
+    "affa20c63df89d7c",
+    "bf65d302d2a772dc",
+    "3c7479a44c52a7b5",
+    "20354bd1ae0785df",
+    "2ffd3fb79e46afbe",
+    "9d7fb758c22ac6ca",
     "87ee2a61aa95346d",
-    "1be72f4ae09f312c",
     "415ce58f5d661b86",
     "007d12df899939e4",
+    "f07d71bc544379b7",
+    "ee9adff0d7c03ac5",
     "b12a0372773c6eb9",
     "9a37c63e0a1f6fe4",
-    "506f7db29d7ac892",
-    "81f0a87f74b6d95a",
+    "ee535c31abb7c790",
+    "00eda3459bb382b1",
+    "95cab7cee4b024f5",
     "d8898d5733323636",
+    "a8b254e41aac2cfd",
+    "498cc0fbd1bedebe",
     "d206c2106f04104c",
     "1a9f098b57f7fa8f",
+    "5ad144191e36e540",
+    "8af8901646eed537",
     "2836337f77c31fbb",
+    "1c019789e0776bf9",
+    "f6f175a512d33c37",
     "2f9fd65840397168",
     "45ae4d049118e89f",
-    "43ff8d42493e9c99",
-    "4145fc347332fe0a",
+    "d72e6edb92309a48",
     "dfa56ace36c4c852",
-    "12ceee60d9896dc3",
+    "61087b7c1604ee0e",
+    "5ff36d90692c75f6",
     "8c0524f7a16144ad",
-    "94cdab47634bd0ad",
     "1715f43d12355fab",
-    "eb5501b55ab43c2a",
+    "e946e30457b8d906",
     "ed3447f5240d79c6",
+    "38123db2e9da3657",
     "42eadacd2b90e88c",
-    "d1adfdd9ac001cf0",
     "7f6ea0eb87d97abe",
-    "10940f6dbf8fcac5",
-    "bbae401eec3fdf5d",
-    "7d34c13c88866a49",
+    "b8a9edd9e02e0b74",
     "16bb51b0517f7f05",
     "f37c7122cad9150e",
     "182ef24532ab0465",
     "d72f823fa32a2c80",
-    "828295fd31ba559c",
+    "78ba2dcc155fbcc0",
     "b46a98b7a4658009",
-    "df41e11210ac1b41",
-    "ee535c31abb7c790",
+    "84fe587c942e083a",
     "dc0a8e7a0b97dd61",
+    "aad9c666c54b446e",
+    "77ce9cf5fcd5e59f",
     "ec6d1a7c02121b33",
-    "9bf2dd3c21acbf41",
+    "33439e95294d2077",
     "a64a0d3c725cab64",
-    "45ec076ee6717593",
+    "85d69d5427b34941",
     "9f88b799165bc31f",
     "36849d4327ed5523",
-    "9e72c0af030ec5c3",
+    "44beef1456dedf8d",
     "55586b6deeaad22d",
-    "1ad4148260ca1ad1",
-    "b626af2b4548bfc3",
+    "2bf2659a7235208b",
+    "beb332bc6d9c9d6b",
     "d46643723c3d4baa",
     "01c55a0fbaf247f9",
     "11b322ede5b67240",
     "82653df57e7e3ea9",
+    "1a73f56d8473c93e",
+    "67703dc90fbb8ab4",
     "9b3df473e42fe8cc",
-    "db6602cec1bcb32c",
+    "0b63af0af4094a8e",
     "6d2d4b110a9b2ac7",
     "163ddc21f9311347",
     "1f02670872953a19",
-    "da9ac2eb854ef899",
     "02249618d59c0dd4",
-    "5892489d8b11ce1d",
-    "67916225f9e13385",
+    "e376acd9bbcfb08c",
     "b111381ca2a69a9e",
-    "f0af63b4180d3b20",
     "4e4466e9501e0171",
+    "348e6f27406c5c7b",
+    "b88a63c29ca8f317",
+    "47ebe87e18a511e6",
     "e32b353721b957b4",
+    "c2fc3e055603385f",
     "800a001053849927",
     "21d197b774610c7a",
+    "149f2fc3e1dec9b2",
     "e5c9b44a58dd2913",
     "3943d7c1ae75fbd6",
-    "aa0207aae68d75a5",
-    "69b2a008b8011044",
+    "48d1bc474807e666",
+    "02ac7434666fb76c",
+    "3fb050d0f44d5df8",
+    "8c76622339c54dcc",
+    "1dfa1bf12a46d2f8",
+    "1c7bc77d0c4d40ab",
     "6986213ce49fc976",
-    "2bcbe26612e8b4e8",
-    "08214742c8f1c1ae",
-    "a97fb9730a572619",
+    "880f0911ad75eb29",
     "0298989751cf7d5d",
+    "e81f2f0c0f430748",
+    "b0ae340326c98163",
     "9cbe8f95dda30178",
     "828c06f1d51be4f7",
     "a3d59afe0aa352aa",
-    "1db2b31937e9767e",
+    "347d8e22065e5f31",
+    "aafc05b78bc428e4",
+    "61baa4980a6bd3b1",
     "c4045b0f795ec137",
-    "7c94f41ecb80d1d4",
+    "16b842e8fa332168",
+    "1db2b31937e9767e",
     "9d83d16859a55792",
     "6d3c056599dc845d",
     "d5c9dcb9928c79c7",
-    "05f2cec9abe94e84",
-    "e674fbea1f28656c",
     "d05e88ae0515edae",
     "094d5c6aadc2e94d",
     "d37f681f5485e71f",
@@ -97,40 +236,44 @@
     "41101e48608734a8",
     "df0c642e43e2a40f",
     "6fed87aa613677f7",
+    "e8fb8425d06487a0",
     "2f578382dcec2403",
-    "77f899adc00b400e",
     "a2468f140e5a79db",
-    "9269a7b0ce321bf7",
+    "f4e0f8602ac66ec5",
     "39330081d0ecabad",
     "a8c9f23f9eeae784",
-    "409a62179dc002c9",
+    "3e7c0bbccff219f6",
+    "04d452fce237fe41",
+    "559977e435a0f8a8",
     "b9452a8db5e408f0",
     "c16c5c83f925ca54",
+    "bba4af1b57444c34",
     "401ea60bd927f945",
+    "ca1f2f1e0b5c1dfc",
     "1d495d9b95d0d04d",
-    "4ebf8cf953cc8d94",
+    "56c050d0a9e868f4",
     "6b00359493623637",
     "8f41ebe38825a210",
     "432fcb3862fe00dc",
-    "9ed48a5d4b7de9ad",
     "fa6868e8a853ab84",
     "283f1f9a44bce43a",
-    "84935d7cc9ad31d2",
     "a0c9512c290de1dc",
-    "67f178bb328bfd4a",
     "e2f861113a6c86db",
+    "fc824eb755f16ed7",
     "d3c7226e96f1ad1a",
     "15f952b8a680aa75",
-    "0a9f49c357a2fc25",
+    "932b601592b2874a",
+    "e4aeb9b6166385e1",
     "550a56dc55e1c69f",
     "152a189944261d94",
-    "81913be06db9152d",
     "25e106861de6ffe5",
     "c8b2bff80d95b6e4",
+    "53fb186aa389acee",
+    "3455840a4eca7fda",
     "8905e83524ea3c55",
     "e95bfc0666a80b0f",
+    "4efbd9075b7fe263",
     "59ce63d7e0d8d6c5",
-    "54cb013daea98c10",
     "c272bebc46bd8d4a",
     "1679bfeee0d43cd5",
     "114bf7f892b192fb",
@@ -143,18 +286,19 @@
     "67eba498240ed360",
     "83d99048da7b79df",
     "47f3fa4edda814af",
+    "e4f4c6a08dd7bd75",
     "ada4a7969e8ad24a",
-    "f5d9580591633067",
+    "a97fb9730a572619",
     "5365ff429a5ef958",
     "82e77092e71e7b79",
-    "e4f4c6a08dd7bd75",
     "72a4e0feabd0ce7d",
     "d7d22cd466d4959a",
+    "0f9c02b084eaf125",
     "446c65f5ef21d60b",
     "1e2b5a233e898cf6",
     "1eaf68e8fe74e8e0",
-    "8d1fdf21f737d420",
     "d256d54c3affde18",
+    "983a0627bbbc3d49",
     "36a8011bade1f752",
     "e1fc868e4c967545",
     "65178d7105ca912a",
@@ -179,15 +323,16 @@
     "7147d16e498294b8",
     "3e8755133945201a",
     "19a836d20c14fe92",
+    "464c7729f018f89d",
     "c0a71d0a8a12ff62",
     "db60836de9769fcd",
     "db72bac02dd1ab8b",
     "e9f048d04d648a31",
     "dc73ab48703f8cef",
-    "3b00d692e7e852c8",
     "372cd9a07882cd26",
     "0bed9f3fc11991af",
     "1ceab48d580602f5",
+    "676c9e9cc5cba02a",
     "7cb9341fab795972",
     "adb1721290561d6f",
     "ef7165d438c91b85",
@@ -195,21 +340,23 @@
     "2e832187ba4b8d24",
     "01c0eb0cde3673cd",
     "d004f3370ebf1474",
+    "1a3463228b49a145",
     "51a0c3396ea3185e",
     "300a7bccd261a828",
     "844d8ce473657555",
     "9b5caf67b0b5df60",
     "4eed7e54aa27b8c5",
     "892b6f2ec60b35e7",
+    "970b8c22a96b0f90",
     "3203502eac27f0fc",
     "6d4e432d6298ed91",
-    "58fd252acdbd0fc8",
     "214b173671943d8a",
     "7ca8f4c3eb10c683",
     "b3ece815783c553e",
     "b98195246fe0b0a7",
     "000474c1ae944d67",
     "3236b6e7eee1ae9a",
+    "198fe8c5765993f5",
     "05293eeca4370ea8",
     "5cc2a31e95c58a2b",
     "0ff082746e7ccc2c",
@@ -220,14 +367,17 @@
     "7bcc138b6693a786",
     "91acd7e258add9bf",
     "d41cf9bd4a3df794",
-    "75065be8094def7d",
     "401caaebe8caf68d",
     "ff035b9ec6b67a0b",
     "88f335469bee5088",
     "284e1f15c3f92c64",
     "73324766b0f3d832",
     "6787d2bad6dfaf35",
+    "75065be8094def7d",
+    "0ace3a7120fdc110",
     "27c686b503abcb07",
+    "a00cac3e7ccba104",
+    "64b2af4300a1de33",
     "e66bd485641e3fa1",
     "0b16e0b1af16fe77",
     "e6c14e84454c6c14",
@@ -250,182 +400,34 @@
     "05b93c7df6189538",
     "63949b425dc3d741",
     "631bc926b72d3845",
-    "1f1ef30e4cf9796b",
-    "b004036e213f1c68",
-    "1e6b879fea727d73",
-    "c0bf36a4f077aefa",
-    "e88086c06a9046fc",
-    "29343aae67f17aec",
-    "aa34c76c89f36dd8",
-    "9dabf50cd956e719",
-    "ad86cc44009fd51b",
-    "f4d61f6d9a9c459e",
-    "00261697b96ac661",
-    "451f372189e0f9e2",
-    "d01195cc5fe1f944",
-    "f250d2771ee97760",
-    "adc7a3192111949e",
-    "73048a4d02e5293f",
-    "49b645b72f9267b4",
-    "8019a461f58c33c7",
-    "972fba075eca1aea",
-    "7402eeece0c467ef",
-    "5120abf99bca4d47",
-    "17c169672e96b771",
-    "56a2d2d3c0978973",
-    "3fd3177891a70cde",
-    "8780338858139fc6",
-    "3181fd3c3ca0f62c",
-    "e763e40139ef92d5",
-    "4b38f4d2ecd09a4c",
-    "3891994cdd555a8f",
-    "7aaa1398f1503a47",
-    "7acdc096596f6cbd",
-    "8fbc3962783a7287",
-    "37700cbf1daa6c5b",
-    "bb266823f9a78dd3",
-    "83e42fa3ef6a8d17",
-    "af7a0ba7de29f454",
-    "43c443b7850945d7",
-    "c356045718217756",
-    "4c12382eeb8571fc",
-    "e757de1e0539460c",
-    "a90904645bbd2ca3",
-    "c82083350cb678f4",
-    "d6b67618147450c1",
-    "cdaa812e54231d86",
-    "537666b43d3888e6",
-    "f8d74debd9a2be3e",
-    "19be251f58b6847b",
-    "697026f3a8077585",
-    "31535cb5edeedcf1",
-    "cebb4f62afbb6792",
-    "5433bc81f3f50a57",
-    "911afe5197e56100",
-    "92c2bb927aa838eb",
-    "802d08382267b0c3",
-    "f1029fcd9c6cf9c8",
-    "2a8f626b8f0fcf72",
-    "30c17b29a45160d1",
-    "8629d8793da51b4d",
-    "d726034b9bc78a79",
-    "6d9d435521a1c993",
-    "15fdc380fe8e9324",
-    "72ad3ae1fcd6a650",
-    "8af975ed85e14eda",
-    "e063dd602e8ba9a4",
-    "e90caebce4237bb6",
-    "abf875c29140a546",
-    "780d64e2538472b9",
-    "661e6e7d022cf909",
-    "acca2ac37d639b1e",
-    "0a49ac549b819a12",
-    "105607b098ff3d4b",
-    "d0a0f38569618a2c",
-    "154355af4a951875",
-    "c04d11cf38ae58c7",
-    "6a95af25d099cf39",
-    "b64334ab24460bd3",
-    "91b141da841e0caf",
-    "8a64098ddfe9542f",
-    "57c5ea96dc65627d",
-    "6c3e0441cae37eed",
-    "8e7bfb76849059f7",
-    "3123fc57ccb2ee23",
-    "de827658c0e6d41a",
-    "e00ab2c223437705",
-    "d94c28540894165b",
-    "e97f0b113ab19ef2",
-    "9bbefcd6622becc4",
-    "18b1d44e7d7f26ad",
-    "377c34946f0b7011",
-    "140b7949f080ae09",
-    "d18e24b8b9d0df85",
-    "ad7640b0e91e26b0",
-    "d2735192241ff1e0",
-    "d844e2914e3172ec",
-    "fb5dc2e57b02c792",
-    "0d3670ad0211c4d5",
-    "1de06160530936a0",
-    "7615417533888f3a",
-    "ac0c9d98b1f8cf04",
-    "cfe830e4f3955c3e",
-    "e0184a79a8d0a572",
-    "2a4489bcfb753b0b",
-    "157ae1a4ada0f186",
-    "7c64298da5782169",
-    "e61e3473761cb144",
-    "dce1dd4c8aa2838e",
-    "cf17f5c43e4fbf45",
-    "a74fd4e8733f1636",
-    "4b8846290264cf65",
-    "0d15af19964c55f3",
-    "b5a457f8b2aab2c0",
-    "62f094b5465dca7e",
-    "c1a744dcd418c5f3",
-    "923b2791ac5fb9c1",
-    "0f613dd9a28ae739",
-    "d02742e5b8786827",
-    "ce663382573b7f67",
-    "c7ef671982fa5b8d",
-    "fd9741c98ca7f462",
-    "49051f426556b478",
-    "72254821feb0455e",
-    "6b7eb3e191f75aa5",
-    "4f0e7f4ad13505a6",
-    "0237c6e35a405d23",
-    "208150edce36767e",
-    "94bb0cecc90b271a",
-    "4afa4fdf085ae7ef",
-    "f3efae51c4a4a1f2",
-    "44e642574c1477f0",
-    "a55699565fc32574",
-    "7478c2743aaf0dc0",
-    "d370608cef463d7f",
-    "3935d76d903fcd75",
-    "871b2e5748fe1f9b",
-    "9219382326dd3750",
-    "5c7fc091be34e2c8",
-    "9c0c371725eaa051",
-    "13dbc158f7af6714",
-    "04571fb7eb142873",
-    "c63db955c2b4ee4e",
-    "86977272b7c83de0",
-    "364187532dbcad40",
-    "b5aa8766fe2833b7",
-    "988271b0b83b0509",
-    "5070a27eca33e88c",
-    "993a40030092914b",
-    "c5f75b54cba43de2",
-    "0f42cfaa1cd33368",
-    "1fd5b11c961f0f26",
-    "461b57360cb9b2ab",
-    "238e21e1f3dba75f"
+    "1f1ef30e4cf9796b"
   ],
   "riskCases": {
     "RC_83970893aa10": {
       "caseId": "RC_83970893aa10",
-      "canonicalEventTitle": "홍해 및 호르무즈 해협 피격·경고 증대에 따른 해상 물류/운임 리스크",
+      "canonicalEventTitle": "미국의 대이란 타격 검토 및 홍해서 해상 안보 위기 심화로 유가·운임 상승",
       "assessmentStatus": "ALERT",
       "severity": "MEDIUM",
       "firstSeen": "2026-08-21T07:17:02.338Z",
-      "lastUpdated": "2026-12-30T16:05:54.476Z",
-      "lastAnalyzed": "2026-12-30T16:05:54.476Z",
-      "riskType": "물류 및 해상 운송 리스크",
+      "lastUpdated": "2026-12-31T10:36:36.081Z",
+      "lastAnalyzed": "2026-12-31T10:36:36.081Z",
+      "riskType": "logistics",
       "facts": [
-        "후티 반군이 사우디아라비아 7개 항구에 대피 경고를 발령함",
-        "호르무즈 해협 근해에서 상선 드론 공격으로 선원이 사망하고 유조선 폭발/화재 사건이 발생함"
+        "미국 트럼프 대통령이 이란에 대한 새로운 군사 타격을 검토 중이라는 보도로 국제 유가가 4~5% 급등함",
+        "후티 반군의 홍해 선박 공격이 지속되며 수에즈 운하 통항 차질이 이어지고 있음",
+        "양밍해운 등 주요 선사들이 2027년 해운 시장에 대해 홍해 재개 불확실성과 항만 적체를 지목함"
       ],
       "inferences": [
-        "중동 주요 해상 수송로의 군사적 위험 고조로 주요 선사들의 우회 항로 채택 가능성이 높아짐",
-        "해상 운임(Freight Surcharge) 및 전쟁 위험 보험료 상승으로 EU 및 GCC향 수출 비용 부담이 증가함"
+        "군사적 긴장 고조 시 선박 전쟁보험료(War Risk Surcharge) 및 벙커유(BAF) 할증료가 즉각 인상됨",
+        "아시아-유럽 노선의 희망봉 우회가 장기화되어 운임 고공행진과 선박 리드타임(10~14일) 지연이 고착화됨",
+        "중동 GCC향 선적 역시 호르무즈 해협 위협 시 운임 및 보험료가 동반 폭등할 위험이 있음"
       ],
       "assumptions": [
-        "분쟁 상황이 장기화될 경우 한국발 중동/유럽향 컨테이너 및 벌크선 운항 지연이 가중될 것이다"
+        "미국의 대이란 군사 공격이 실제 실행될 경우 중동 전역의 해상 물류 마비 및 유가 폭등이 수반됨"
       ],
       "missingEvidence": [
-        "한국발 GCC 및 EU 노선 국적/외항 선사의 실제 운임 인상폭 및 할증료 부과 내역",
-        "철강재 전용선/컨테이너선의 우회 항로 변경 공식 공지 여부"
+        "실제 군사 공격 개시 여부 및 이란의 호르무즈 해협 봉쇄 행동 여부",
+        "주요 컨테이너/벌크 선사의 1월 긴급 할증료(Emergency Surcharge) 공시 내역"
       ],
       "exposure": {
         "products": [
@@ -435,34 +437,33 @@
           "COLOR"
         ],
         "regions": [
-          "GCC",
           "Europe",
-          "Korea Export"
+          "GCC"
         ],
         "routes": [
-          "Red Sea Route",
-          "Strait of Hormuz Route"
+          "Asia-to-Europe via Cape of Good Hope",
+          "Asia-to-Middle East via Strait of Hormuz"
         ],
         "tradeMeasures": []
       },
       "causalChain": [
         {
-          "step": "홍해 및 호르무즈 해협 내 드론/미사일 피격 및 경고 발생",
+          "step": "미국의 이란 타격 검토 보도 및 유가 급등, 홍해 공격 지속",
           "state": "CONFIRMED"
         },
         {
-          "step": "선선 우회 운항 및 전쟁 위험할증료(War Risk Surcharge) 부과",
+          "step": "해상 운임 할증료(BAF, War Risk) 인상 및 장기 우회 항로 유지",
           "state": "CONDITIONAL"
         },
         {
-          "step": "EU 및 GCC향 철강 수출 물류비 증가 및 리드타임 지연",
+          "step": "유럽 및 GCC향 철강 수출 물류비 증가 및 운송 리드타임 장기화",
           "state": "CONDITIONAL"
         }
       ],
       "impactVectors": {
         "price": "UP",
         "cost": "UP",
-        "demand": "NEUTRAL",
+        "demand": "DOWN",
         "sales": "DOWN",
         "freight": "UP",
         "leadTime": "UP",
@@ -472,22 +473,23 @@
       },
       "scores": {
         "evidenceQuality": 2,
-        "exposureProximity": 3,
+        "exposureProximity": 2,
         "causalStrength": 2,
         "businessMateriality": 2,
         "urgency": 2
       },
-      "threat": "운임 급등 및 선복 확보 난항으로 인해 EU 및 GCC향 최종 도착 가격경쟁력이 약화되고 인도 기한 미준수 위험이 상승함",
-      "opportunity": "경쟁 원산지 대비 안전 항로/선복 사전 확보 시 공급 안정성을 기반으로 수주 이점 확보 가능",
+      "threat": "유럽 및 GCC행 CFR/CIF 계약 건의 운임 급등으로 인한 영업 마진 잠식, 선복 부족 및 납기 지연에 따른 바이어 클레임",
+      "opportunity": "유럽 내 바이어들이 운송 리드타임 장기화에 대비해 조기 재고 확보를 위한 긴급 주문을 발주할 가능성",
       "timeHorizon": "NOW",
       "watchSignals": [
-        "UKMTO 및 해운선사(Maersk, HMM 등)의 홍해/중동 항로 우회 공지",
-        "해상보험사들의 전쟁 위험 할증률(War Risk Premium) 조정 추이"
+        "상하이컨테이너운임지수(SCFI) 및 유럽/중동향 철강 벌크 운임 추이",
+        "미국의 대이란 실제 군사 조치 여부 및 호르무즈 해협 긴장 수위",
+        "주요 해운사들의 중동/유럽 항로 위험 할증료 부과 공지"
       ],
-      "counterScenario": "주요국 외교적 개입 및 안보 수송 지원으로 해상 항로가 정상화될 경우 운임 상승 압력이 빠르게 완화될 수 있음",
+      "counterScenario": "외교적 합의나 엄포용 발언에 그칠 경우 유가 및 운임 위험 프리미엄이 단기 급락할 수 있음",
       "suggestedActions": [
-        "GCC 및 EU향 출하 건에 대한 선복 사전 확보 및 물류비 할증 조건 계약 반영",
-        "삼국간 거래 시 중동 경유 항로 위험 부담 주체(Incoterms) 점검"
+        "유럽 및 중동향 신규 수출 계약 시 FOB 조건 우선 체결 또는 CFR 시 운임 변동 연동 조건(Freight Escalation Clause) 삽입",
+        "현재 진행 중인 유럽향 선적 건의 선복 사전 부킹 및 선적 리드타임 바이어 사전 고지"
       ],
       "evidenceFingerprints": [
         "31a61c76d3227b87",
@@ -3549,7 +3551,16 @@
         "63478c000dee8087",
         "a94d5367430ad1e8",
         "3276c9072337f296",
-        "8d59790a98b77e3d"
+        "8d59790a98b77e3d",
+        "e674fbea1f28656c",
+        "5edc0b5319742ef8",
+        "d6c16904e2f66f46",
+        "23c601a2c31e0f14",
+        "b2c8c502c89e39f7",
+        "c62b8d3fd939d1c4",
+        "a65fae31429c3468",
+        "5a05752ab8b6ddcb",
+        "d72e6edb92309a48"
       ],
       "evidenceIndices": [
         202,
@@ -3564,12 +3575,6 @@
         288
       ],
       "history": [
-        {
-          "date": "2026-12-20T22:44:09.810Z",
-          "status": "ALERT",
-          "severity": "MEDIUM",
-          "newEvidenceCount": 1
-        },
         {
           "date": "2026-12-21T05:03:22.835Z",
           "status": "ALERT",
@@ -3683,6 +3688,12 @@
           "status": "ALERT",
           "severity": "MEDIUM",
           "newEvidenceCount": 8
+        },
+        {
+          "date": "2026-12-31T10:36:36.081Z",
+          "status": "ALERT",
+          "severity": "MEDIUM",
+          "newEvidenceCount": 9
         }
       ]
     },
@@ -24868,6 +24879,684 @@
           "status": "WATCH",
           "severity": "LOW",
           "newEvidenceCount": 1
+        }
+      ]
+    },
+    "RC_0c22091e09e0": {
+      "caseId": "RC_0c22091e09e0",
+      "canonicalEventTitle": "EU 철강 세이프가드 쿼터 연말 조기 소진 및 중국·튀르키예 초과",
+      "assessmentStatus": "WATCH",
+      "severity": "MEDIUM",
+      "firstSeen": "2026-12-31T10:36:36.081Z",
+      "lastUpdated": "2026-12-31T10:36:36.081Z",
+      "lastAnalyzed": "2026-12-31T10:36:36.081Z",
+      "riskType": "trade_policy",
+      "facts": [
+        "연말 기준 EU 철강 수입 쿼터가 다수 품목군에서 조기 소진됨",
+        "중국 및 튀르키예산 철강 수입량이 EU 수입 쿼터를 초과함"
+      ],
+      "inferences": [
+        "쿼터를 초과한 중국 및 튀르키예산 물량에는 25%의 세이프가드 관세가 부과되어 단기적으로 유럽 내 경쟁력이 급감함",
+        "경쟁국의 조기 쿼터 소진으로 인해 유럽 역내 코일/도금재 유통 가격이 단기 지지받을 가능성이 있음"
+      ],
+      "assumptions": [
+        "한국산 GI/GL(Category 4A/4B) 또는 CRC(Category 2) 쿼터는 아직 잔여량이 남아있거나 다음 분기 리셋 시점에 여유가 있음"
+      ],
+      "missingEvidence": [
+        "소진된 구체적 세이프가드 카테고리(도금강판 4A/4B, 냉연 2 등) 명세",
+        "한국산 잔여 쿼터 현황 및 쿼터 리셋(다음 분기 초) 일정"
+      ],
+      "exposure": {
+        "products": [],
+        "regions": [
+          "Europe"
+        ],
+        "routes": [
+          "Korea-to-Europe"
+        ],
+        "tradeMeasures": [
+          "EU Steel Safeguard Quota",
+          "25% Out-of-Quota Tariff"
+        ]
+      },
+      "causalChain": [
+        {
+          "step": "중국 및 튀르키예산 철강의 EU 수입 쿼터 조기 소진 및 초과 발생",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "초과 물량에 25% 관세 부과되어 경쟁국 저가 오퍼 유입 차단",
+          "state": "CONDITIONAL"
+        },
+        {
+          "step": "한국산 도금/냉연재의 유럽 수출 쿼터 잔여 시 반사이익 수주 기회 발생",
+          "state": "UNCONFIRMED"
+        }
+      ],
+      "impactVectors": {
+        "price": "UP",
+        "cost": "NEUTRAL",
+        "demand": "UP",
+        "sales": "UP",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "UP",
+        "competition": "DOWN",
+        "opportunity": "UP"
+      },
+      "scores": {
+        "evidenceQuality": 1,
+        "exposureProximity": 2,
+        "causalStrength": 2,
+        "businessMateriality": 2,
+        "urgency": 1
+      },
+      "threat": "한국산 쿼터 역시 조기 소진 품목에 포함되어 있을 경우 25% 관세 노출로 인한 통관 보류 및 수출 차질 발생 위험",
+      "opportunity": "중국·튀르키예산 저가재 유입 차단 기간 동안 유럽 바이어의 대체 공급선 수요 확보 및 오퍼 단가 인상 기회",
+      "timeHorizon": "WEEKS",
+      "watchSignals": [
+        "EU 세관 당국 세이프가드 카테고리별 잔여 쿼터 실시간 현황(특히 Cat 4A, 4B)",
+        "유럽 코일 유통업체의 1분기 수입 오퍼 문의 추이"
+      ],
+      "counterScenario": "다음 분기 초(1월 1일) 쿼터 리셋과 동시에 누적 대기 물량이 대거 통관되며 공급 과잉으로 가격이 재차 급락할 수 있음",
+      "suggestedActions": [
+        "유럽 수출 진행 건의 선적/도착일 기준 쿼터 잔여량 실시간 확인 및 통관 시점 조율",
+        "경쟁국 쿼터 소진 품목을 정밀 파악하여 한국산 쿼터 여유 품목 중심 스팟 오퍼 제안"
+      ],
+      "evidenceFingerprints": [
+        "f8821f84cfdac513",
+        "7b54f60a401c95f1"
+      ],
+      "evidenceIndices": [
+        63,
+        64
+      ],
+      "history": [
+        {
+          "date": "2026-12-31T10:36:36.081Z",
+          "status": "WATCH",
+          "severity": "MEDIUM",
+          "newEvidenceCount": 2
+        }
+      ]
+    },
+    "RC_f34c1d541819": {
+      "caseId": "RC_f34c1d541819",
+      "canonicalEventTitle": "한국 정부, 중국산 도금·컬러강판 덤핑 관련 가격약속 수락",
+      "assessmentStatus": "ALERT",
+      "severity": "HIGH",
+      "firstSeen": "2026-12-31T10:36:36.081Z",
+      "lastUpdated": "2026-12-31T10:36:36.081Z",
+      "lastAnalyzed": "2026-12-31T10:36:36.081Z",
+      "riskType": "trade_policy",
+      "facts": [
+        "한국 무역위원회가 중국산 도금강판 및 컬러강판에 대한 가격약속(Price Undertaking) 제의를 수락함",
+        "규격별로 최저수입가격(MIP)을 차등 적용하기로 결정함"
+      ],
+      "inferences": [
+        "중국산 저가 도금 및 컬러강판의 한국 내 무차별 유입에 제동이 걸려 국내 유통 하방 경직성이 강화됨",
+        "국내 도금 판재류 가격 안정화 및 한국 밀(제강사)의 출하 가격 방어력이 높아짐"
+      ],
+      "assumptions": [
+        "중국산 소재(HRC/CRC) 원자재 수입에는 적용되지 않고 완제품(GI/COLOR)에 한정 적용됨"
+      ],
+      "missingEvidence": [
+        "규격별 구체적인 최저수입가격($/톤 또는 원/톤) 수준",
+        "가격약속에 참여한 중국 밀 명단 및 비참여 밀에 대한 덤핑방지관세율"
+      ],
+      "exposure": {
+        "products": [
+          "GI",
+          "COLOR"
+        ],
+        "regions": [
+          "Korea Export"
+        ],
+        "routes": [
+          "China-to-Korea"
+        ],
+        "tradeMeasures": [
+          "Price Undertaking",
+          "Minimum Import Price (MIP)"
+        ]
+      },
+      "causalChain": [
+        {
+          "step": "한국 정부의 중국산 도금·컬러강판 가격약속 공식 수락 및 MIP 설정",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "중국 밀의 국내 저가 투매 중단 및 수입 단가 하한선 형성",
+          "state": "CONDITIONAL"
+        },
+        {
+          "step": "국내 도금/컬러 유통가 회복 및 국내 생산 코일의 가격 경쟁력 개선",
+          "state": "CONDITIONAL"
+        }
+      ],
+      "impactVectors": {
+        "price": "UP",
+        "cost": "NEUTRAL",
+        "demand": "UP",
+        "sales": "UP",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "UP",
+        "competition": "DOWN",
+        "opportunity": "UP"
+      },
+      "scores": {
+        "evidenceQuality": 2,
+        "exposureProximity": 3,
+        "causalStrength": 3,
+        "businessMateriality": 2,
+        "urgency": 2
+      },
+      "threat": "중국산 저가 코일을 수입하여 국내 가공 후 재수출하거나 유통하던 트레이더의 마진 축소",
+      "opportunity": "국내산 GI/COLOR 제품의 단가 정상화 및 가격 덤핑 방어로 인한 영업 마진 개선",
+      "timeHorizon": "DAYS",
+      "watchSignals": [
+        "공시된 규격별 최저수입가격과 현재 중국 FOB/국내 유통가의 갭",
+        "국내 제강사들의 1~2월 GI/COLOR 내수가격 추가 인상 발표 여부"
+      ],
+      "counterScenario": "",
+      "suggestedActions": [
+        "고시된 최저수입가격 상세표를 입수하여 현재 진행 중인 중국산 수입 계약 건의 위반 여부 점검",
+        "국내산 GI/COLOR 제품 공급 물량 확보 및 가격 반등에 맞춘 견적 단가 상향 조정"
+      ],
+      "evidenceFingerprints": [
+        "11b322ede5b67240"
+      ],
+      "evidenceIndices": [
+        183
+      ],
+      "history": [
+        {
+          "date": "2026-12-31T10:36:36.081Z",
+          "status": "ALERT",
+          "severity": "HIGH",
+          "newEvidenceCount": 1
+        }
+      ]
+    },
+    "RC_c55b92000d79": {
+      "caseId": "RC_c55b92000d79",
+      "canonicalEventTitle": "대만 Yieh Phui, 1월 내수가 인상 및 2월 수출 오퍼 동결",
+      "assessmentStatus": "WATCH",
+      "severity": "MEDIUM",
+      "firstSeen": "2026-12-31T10:36:36.081Z",
+      "lastUpdated": "2026-12-31T10:36:36.081Z",
+      "lastAnalyzed": "2026-12-31T10:36:36.081Z",
+      "riskType": "competition",
+      "facts": [
+        "대만 주요 표면처리강판 제조사인 Yieh Phui가 1월 내수 도금강판 가격을 인상함",
+        "동시에 2월 선적 수출 오퍼 가격은 동결하기로 결정함"
+      ],
+      "inferences": [
+        "대만 내수 원가 상승은 반영하되, 글로벌 수출 시장에서는 점유율 유지를 위해 공격적인 가격 경쟁 기조를 유지함",
+        "아세안 및 미국 등 주요 수출 시장에서 한국산 도금재 대비 대만산의 가격 경쟁력이 유지 또는 강화될 가능성이 있음"
+      ],
+      "assumptions": [
+        "Yieh Phui의 수출 타깃 시장(미국, 동남아 등)과 당사의 주력 수출 시장이 중복됨"
+      ],
+      "missingEvidence": [
+        "구체적인 수출 오퍼 가격 수준($/톤, FOB/CFR 기준)",
+        "지역별(미국, 동남아, 유럽) 차등 오퍼 적용 여부"
+      ],
+      "exposure": {
+        "products": [
+          "GI",
+          "GL",
+          "COLOR"
+        ],
+        "regions": [],
+        "routes": [],
+        "tradeMeasures": []
+      },
+      "causalChain": [
+        {
+          "step": "대만 밀의 내수가 인상 및 2월 수출 오퍼 가격 동결 발표",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "글로벌 시장에서 대만산 도금재의 가격 경쟁력 유지",
+          "state": "CONDITIONAL"
+        },
+        {
+          "step": "한국산 GI/GL/COLOR 수출 견적 시 대만산 대비 가격 스프레드 압박 발생",
+          "state": "CONDITIONAL"
+        }
+      ],
+      "impactVectors": {
+        "price": "DOWN",
+        "cost": "NEUTRAL",
+        "demand": "NEUTRAL",
+        "sales": "DOWN",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "NEUTRAL",
+        "competition": "UP",
+        "opportunity": "NEUTRAL"
+      },
+      "scores": {
+        "evidenceQuality": 2,
+        "exposureProximity": 2,
+        "causalStrength": 2,
+        "businessMateriality": 1,
+        "urgency": 1
+      },
+      "threat": "해외 수출 시장에서 대만산 대비 가격 경쟁 열위로 인한 계약 지연 또는 단가 인하 압박",
+      "opportunity": "대만 내수가 인상으로 인해 향후 대만 밀의 수출 덤핑 여력이 축소될 가능성 모니터링",
+      "timeHorizon": "1-3_MONTHS",
+      "watchSignals": [
+        "2월 선적분 아세안 및 미주향 Yieh Phui 실제 성약가 수준",
+        "대만 타 고로/압연사(CSC 등)의 수출 오퍼 기조 동조 여부"
+      ],
+      "counterScenario": "원자재(HRC, 아연) 가격 추가 상승 시 대만 밀 역시 수출 오퍼를 후속 인상할 수밖에 없음",
+      "suggestedActions": [
+        "아세안 및 미국 바이어와 2월 선적 계약 협상 시 대만산 오퍼 단가 확인 및 품질/납기 차별화로 대응",
+        "단기 스팟 마진 축소 방지를 위한 수주 마진율 점검"
+      ],
+      "evidenceFingerprints": [
+        "88f913620154fb32"
+      ],
+      "evidenceIndices": [
+        57
+      ],
+      "history": [
+        {
+          "date": "2026-12-31T10:36:36.081Z",
+          "status": "WATCH",
+          "severity": "MEDIUM",
+          "newEvidenceCount": 1
+        }
+      ]
+    },
+    "RC_598cec2d59f9": {
+      "caseId": "RC_598cec2d59f9",
+      "canonicalEventTitle": "미국 상무부, 일본산 냉연강판(CRC) AD 연례재심 철회",
+      "assessmentStatus": "INFO",
+      "severity": "LOW",
+      "firstSeen": "2026-12-31T10:36:36.081Z",
+      "lastUpdated": "2026-12-31T10:36:36.081Z",
+      "lastAnalyzed": "2026-12-31T10:36:36.081Z",
+      "riskType": "trade_policy",
+      "facts": [
+        "미국 상무부(DOC)가 일본산 냉연강판(Cold-Rolled Steel Flat Products)에 대한 반덤핑(AD) 행정 재심을 철회(rescind)함"
+      ],
+      "inferences": [
+        "재심 신청 철회는 신청인의 취하나 재심 대상 기간 중 수출 실적 부재 등으로 발생하며, 기존 반덤핑 예치금(cash deposit) 세율이 유지됨",
+        "일본산 CRC의 대미 관세 장벽이 즉각 철폐되거나 급격히 유리해지는 것은 아님"
+      ],
+      "assumptions": [
+        "기존에 부과되어 있던 일본산 냉연강판에 대한 반덤핑 관세율이 그대로 유지됨"
+      ],
+      "missingEvidence": [
+        "재심 철회 배경(신청인 철회 여부 등) 및 적용 중인 일본 밀별 현행 AD 세율",
+        "일본제철 등의 대미 냉연 직접 수출 가능 물량"
+      ],
+      "exposure": {
+        "products": [
+          "CRC"
+        ],
+        "regions": [
+          "US"
+        ],
+        "routes": [
+          "Japan-to-US",
+          "Korea-to-US"
+        ],
+        "tradeMeasures": [
+          "US Anti-Dumping Duty (CRC)"
+        ]
+      },
+      "causalChain": [
+        {
+          "step": "미 DOC의 일본산 CRC 반덤핑 행정재심 철회 고시",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "기존 관세율 유지에 따른 현상 유지 (일본산 수입 장벽 유지)",
+          "state": "CONDITIONAL"
+        }
+      ],
+      "impactVectors": {
+        "price": "NEUTRAL",
+        "cost": "NEUTRAL",
+        "demand": "NEUTRAL",
+        "sales": "NEUTRAL",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "NEUTRAL",
+        "competition": "NEUTRAL",
+        "opportunity": "NEUTRAL"
+      },
+      "scores": {
+        "evidenceQuality": 1,
+        "exposureProximity": 2,
+        "causalStrength": 1,
+        "businessMateriality": 0,
+        "urgency": 0
+      },
+      "threat": "추후 관세 철폐나 일본산 CRC 유입 급증으로 연결될 가능성은 극히 제한적이나 모니터링 필요",
+      "opportunity": "미국 내 일본산 냉연의 관세 장벽이 유지됨으로써 한국산 냉연/도금 소재의 상대적 위치 유지",
+      "timeHorizon": "LONG_TERM",
+      "watchSignals": [
+        "미 DOC 관보(Federal Register)에 고시된 상세 철회 사유 및 기준 세율",
+        "미국 내 일본산 냉연 유통 오퍼 출현 여부"
+      ],
+      "counterScenario": "재심 철회가 무세율 확정이 아닌 기존 고율 관세의 지속 적용을 의미하므로 실질적 시장 변동 없음",
+      "suggestedActions": [
+        "현행 유지 조치로 판단하고 즉각적인 영업 대응보다는 미 관보 원문 확인 및 정기 모니터링 유지"
+      ],
+      "evidenceFingerprints": [
+        "d8b76874870574d9"
+      ],
+      "evidenceIndices": [
+        67
+      ],
+      "history": [
+        {
+          "date": "2026-12-31T10:36:36.081Z",
+          "status": "INFO",
+          "severity": "LOW",
+          "newEvidenceCount": 1
+        }
+      ]
+    },
+    "RC_aa97a11335d9": {
+      "caseId": "RC_aa97a11335d9",
+      "canonicalEventTitle": "튀르키예, 판재류 수입 반덤핑 면제 제도 개정",
+      "assessmentStatus": "WATCH",
+      "severity": "LOW",
+      "firstSeen": "2026-12-31T10:36:36.081Z",
+      "lastUpdated": "2026-12-31T10:36:36.081Z",
+      "lastAnalyzed": "2026-12-31T10:36:36.081Z",
+      "riskType": "trade_policy",
+      "facts": [
+        "튀르키예 정부가 수입 판재류(flat steel)에 대한 반덤핑 관세 면제 규정을 개정함"
+      ],
+      "inferences": [
+        "내수 가공 후 재수출(DIIB 제도 등) 목적으로 반입되던 열연/냉연 수입 소재의 면세 요건이 강화되거나 변경되었을 가능성이 큼",
+        "튀르키예 리롤러(도금·컬러강판 제조사)들의 원자재 조달 원가가 상승할 수 있음"
+      ],
+      "assumptions": [
+        "면제 규정 개정이 규제 강화 방향으로 진행되어 튀르키예 코팅강판 제조사의 수출 원가에 영향을 줌"
+      ],
+      "missingEvidence": [
+        "개정된 면제 규정의 구체적 조항 및 면세 대상 축소/확대 여부",
+        "영향을 받는 구체적 HS 코드(열연 HRC인지 도금재인지 여부)"
+      ],
+      "exposure": {
+        "products": [],
+        "regions": [],
+        "routes": [],
+        "tradeMeasures": [
+          "Türkiye Flat Steel AD Exemptions"
+        ]
+      },
+      "causalChain": [
+        {
+          "step": "튀르키예 정부의 판재류 반덤핑 면제 규정 개정 발표",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "튀르키예 로컬 코팅 밀의 수입 원소재 조달 비용 변동",
+          "state": "UNCONFIRMED"
+        },
+        {
+          "step": "유럽 및 중동 시장에서 튀르키예산 도금재 수출 가격 변동",
+          "state": "UNCONFIRMED"
+        }
+      ],
+      "impactVectors": {
+        "price": "UNKNOWN",
+        "cost": "UNKNOWN",
+        "demand": "UNKNOWN",
+        "sales": "UNKNOWN",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "UNKNOWN",
+        "competition": "UNKNOWN",
+        "opportunity": "UNKNOWN"
+      },
+      "scores": {
+        "evidenceQuality": 1,
+        "exposureProximity": 1,
+        "causalStrength": 1,
+        "businessMateriality": 1,
+        "urgency": 0
+      },
+      "threat": "튀르키예가 면세 확대를 통해 원가 경쟁력을 높일 경우 유럽/중동 시장에서 한국산과의 가격 경쟁 격화",
+      "opportunity": "면세 축소로 튀르키예산 GI/PPGI 수출 원가가 상승할 경우 유럽 시장에서 한국산 반사이익 가능",
+      "timeHorizon": "1-3_MONTHS",
+      "watchSignals": [
+        "튀르키예 무역부 관보 공식 개정안(Inward Processing Regime 변경 내역)",
+        "튀르키예 밀의 대EU 도금재 오퍼 가격 변동 추이"
+      ],
+      "counterScenario": "면제 규정 개정이 단순 행정 절차 간소화에 불과하여 실질 원가 영향이 전무할 수 있음",
+      "suggestedActions": [
+        "튀르키예 관보 세부 내용 파악 전까지 유보적 입장 유지 및 현지 에이전트를 통한 영향 파악"
+      ],
+      "evidenceFingerprints": [
+        "63e8eee439df7afe"
+      ],
+      "evidenceIndices": [
+        60
+      ],
+      "history": [
+        {
+          "date": "2026-12-31T10:36:36.081Z",
+          "status": "WATCH",
+          "severity": "LOW",
+          "newEvidenceCount": 1
+        }
+      ]
+    },
+    "RC_6a1ff820cc6a": {
+      "caseId": "RC_6a1ff820cc6a",
+      "canonicalEventTitle": "베트남 화팟(Hoa Phat), 50개 고급 강종 개발 및 미국 대형 수주",
+      "assessmentStatus": "WATCH",
+      "severity": "LOW",
+      "firstSeen": "2026-12-31T10:36:36.081Z",
+      "lastUpdated": "2026-12-31T10:36:36.081Z",
+      "lastAnalyzed": "2026-12-31T10:36:36.081Z",
+      "riskType": "competition",
+      "facts": [
+        "베트남 화팟(Hoa Phat)이 2026년 약 50개에 달하는 고급 강종(high-quality steel grades) 생산에 성공함",
+        "해당 강종과 관련해 미국 시장으로부터 대규모 수주를 확보함"
+      ],
+      "inferences": [
+        "화팟이 범용 건재용 철강에서 자동차/가전/고급 산업용 판재류 및 특수강 분야로 영역을 확장하고 있음",
+        "미국 시장 내 아시아산 고급 철강재 공급선 경쟁이 심화될 수 있음"
+      ],
+      "assumptions": [
+        "수주 강종에 냉연(CRC) 또는 아연도금(GI) 등 판재류 제품군이 포함되어 있음"
+      ],
+      "missingEvidence": [
+        "미국 대형 수주에 포함된 구체적 강종 및 규격(판재류 CRC/GI 여부, 선재/봉강 여부)",
+        "수주 물량(톤수) 및 선적 일정"
+      ],
+      "exposure": {
+        "products": [],
+        "regions": [
+          "US"
+        ],
+        "routes": [
+          "Vietnam-to-US"
+        ],
+        "tradeMeasures": [
+          "US Section 232 Tariffs"
+        ]
+      },
+      "causalChain": [
+        {
+          "step": "화팟의 50개 고급 강종 생산 성공 및 미국 대형 수주 체결",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "미국 시장 내 고부가가치 강재 수입처의 베트남 다변화",
+          "state": "CONDITIONAL"
+        },
+        {
+          "step": "한국산 대미 고급 판재류 수출 마진 및 물량 경합 발생",
+          "state": "UNCONFIRMED"
+        }
+      ],
+      "impactVectors": {
+        "price": "DOWN",
+        "cost": "NEUTRAL",
+        "demand": "NEUTRAL",
+        "sales": "DOWN",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "NEUTRAL",
+        "competition": "UP",
+        "opportunity": "NEUTRAL"
+      },
+      "scores": {
+        "evidenceQuality": 1,
+        "exposureProximity": 1,
+        "causalStrength": 1,
+        "businessMateriality": 1,
+        "urgency": 1
+      },
+      "threat": "화팟 Dung Quat 2 가동 본격화와 맞물려 미주 고급 판재 시장에서 베트남산 저가 대체재 등장 위협",
+      "opportunity": "화팟의 상공정 소재가 고급화될 경우 삼국간 무역에서 양질의 베트남산 소재 소싱처 확보 가능성",
+      "timeHorizon": "3-6_MONTHS",
+      "watchSignals": [
+        "화팟의 미국 수출 품목 세부 HS 코드 및 쿼터/Section 232 적용 방식",
+        "화팟 Dung Quat 2 고로 열연/냉연 상업 생산 강종 라인업"
+      ],
+      "counterScenario": "미국 수주 품목이 판재류가 아닌 특수 선재(와이어로드)나 구조용 형강일 경우 당사 코팅강판 사업 영향 전무",
+      "suggestedActions": [
+        "미국 바이어 채널을 통해 화팟 수주 강종이 냉연/도금재 계열인지 확인",
+        "베트남발 대미 수출 판재류의 우회덤핑 조사 리스크 검토"
+      ],
+      "evidenceFingerprints": [
+        "d8898d5733323636"
+      ],
+      "evidenceIndices": [
+        137
+      ],
+      "history": [
+        {
+          "date": "2026-12-31T10:36:36.081Z",
+          "status": "WATCH",
+          "severity": "LOW",
+          "newEvidenceCount": 1
+        }
+      ]
+    },
+    "RC_895ab13e315a": {
+      "caseId": "RC_895ab13e315a",
+      "canonicalEventTitle": "미국 트럼프 행정부, 2042년까지 중국산 완성차 수입·판매·생산 전면 금지 서명",
+      "assessmentStatus": "ALERT",
+      "severity": "MEDIUM",
+      "firstSeen": "2026-12-31T10:36:36.081Z",
+      "lastUpdated": "2026-12-31T10:36:36.081Z",
+      "lastAnalyzed": "2026-12-31T10:36:36.081Z",
+      "riskType": "demand",
+      "facts": [
+        "트럼프 미국 대통령이 2042년까지 중국산 자동차의 미국 내 수입, 판매 및 생산을 금지하는 법안에 서명함",
+        "중국 정부는 미국의 무역 무기화를 강력히 비판함"
+      ],
+      "inferences": [
+        "미국 내 완성차 생산 및 공급망에서 중국산 부품 및 강재 유입이 원천 차단됨",
+        "미국 완성차 공장향 한국산 자동차용 강판(GI, 합금화도금재, 고장력 CRC) 수요의 중장기 안정성 확보",
+        "글로벌 시장 진출이 막힌 중국 자동차 및 도금 강재가 동남아·중동·남미 등 제3국으로 덤핑 전환될 위험"
+      ],
+      "assumptions": [
+        "금지 대상이 완성차뿐 아니라 중국 자본 부품사 및 공급망 전반으로 확대 해석됨"
+      ],
+      "missingEvidence": [
+        "멕시코 등을 경유한 우회 생산(USMCA 원산지 규정)에 대한 제재 세부 규정",
+        "자동차용 도금강판 및 가공 부품에 대한 세부 규제 포함 여부"
+      ],
+      "exposure": {
+        "products": [
+          "CRC",
+          "GI"
+        ],
+        "regions": [
+          "US"
+        ],
+        "routes": [
+          "Korea-to-US"
+        ],
+        "tradeMeasures": [
+          "US Chinese Vehicle Ban Act",
+          "USMCA Rules of Origin"
+        ]
+      },
+      "causalChain": [
+        {
+          "step": "미국의 15년간 중국산 자동차 수입·판매·제조 금지 법안 서명",
+          "state": "CONFIRMED"
+        },
+        {
+          "step": "미국 내 비중국계(한국, 일본, 미국, 유럽) 완성차 제조사의 생산 독점 유지",
+          "state": "CONDITIONAL"
+        },
+        {
+          "step": "미국향 비중국계 자동차용 도금/냉연 판재류 수요 지속 및 보호",
+          "state": "CONDITIONAL"
+        },
+        {
+          "step": "중국 잉여 자동차 강판의 동남아 등 비규제 시장 덤핑 유입",
+          "state": "UNCONFIRMED"
+        }
+      ],
+      "impactVectors": {
+        "price": "NEUTRAL",
+        "cost": "NEUTRAL",
+        "demand": "UP",
+        "sales": "UP",
+        "freight": "NEUTRAL",
+        "leadTime": "NEUTRAL",
+        "compliance": "UP",
+        "competition": "NEUTRAL",
+        "opportunity": "UP"
+      },
+      "scores": {
+        "evidenceQuality": 2,
+        "exposureProximity": 2,
+        "causalStrength": 2,
+        "businessMateriality": 2,
+        "urgency": 1
+      },
+      "threat": "중국 내 잉여 자동차용 GI/CRC 및 일반 판재류가 아세안, 중동 등 삼국간 무역 시장으로 밀려나와 판가 하락 유발 위험",
+      "opportunity": "미국 현지 진출 한국 완성차/부품사 공급망 내 한국산 자동차용 GI/CRC 공급 물량 독점적 지위 장기 유지",
+      "timeHorizon": "3-6_MONTHS",
+      "watchSignals": [
+        "미국 상무부의 자동차 공급망 세부 시행령 및 부품 원산지 규정 발표",
+        "중국 바오스틸, 안강 등 자동차 강판 메이커의 동남아향 오퍼 단가 추이"
+      ],
+      "counterScenario": "중국 완성차 제조사들이 유럽, 중동, 동남아로 판매처를 전면 전환하며 해당 지역의 비중국계 수요를 잠식할 위험",
+      "suggestedActions": [
+        "미국 향 자동차 부품/강판 공급 고객사 대상 장기 공급 계약 우선 타진",
+        "동남아/중동 시장에서 중국산 판재 덤핑 확대에 대비한 고부가가치(건재 특화 COLOR/GL) 포트폴리오 비중 확대"
+      ],
+      "evidenceFingerprints": [
+        "d4a32a5a1340ff72",
+        "7e6454cd09173834",
+        "ba498e68eceb9637",
+        "38123db2e9da3657",
+        "163ddc21f9311347"
+      ],
+      "evidenceIndices": [
+        26,
+        38,
+        110,
+        157,
+        190
+      ],
+      "history": [
+        {
+          "date": "2026-12-31T10:36:36.081Z",
+          "status": "ALERT",
+          "severity": "MEDIUM",
+          "newEvidenceCount": 5
         }
       ]
     }
